@@ -1,0 +1,46 @@
+name: run
+
+# One run of the test: make and load the data, build the ontology, ask the questions under both
+# setups once, score. Settings come from run.json. Results are committed back to the branch.
+# Needs repo secrets OPENROUTER_API_KEY and OPENAI_API_KEY.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: run
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Run
+        timeout-minutes: 170
+        run: bash harness/run_stage.sh
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git add results
+          git diff --cached --quiet && exit 0
+          git commit -m "Results: $(jq -r .run_id run.json) (run ${{ github.run_id }})"
+          git push -q origin HEAD:${GITHUB_REF_NAME}

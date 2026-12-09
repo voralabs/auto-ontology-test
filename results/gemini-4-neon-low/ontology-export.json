@@ -1,0 +1,3858 @@
+{
+ "catalog_database": [
+  {
+   "id": "e66c816b-3373-4ceb-9bf0-879ea417c7c2",
+   "name": "erp",
+   "connection": null,
+   "dialect": null,
+   "description": null,
+   "description_certified": false,
+   "imported_id": null,
+   "created": "2026-12-09 05:34:27.785057+00:00",
+   "pulled": "2026-12-09 05:34:27+00:00",
+   "owner_id": null
+  }
+ ],
+ "catalog_schema": [
+  {
+   "id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "database_id": "e66c816b-3373-4ceb-9bf0-879ea417c7c2",
+   "name": "erp",
+   "description": null,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:34:27.785057+00:00"
+  }
+ ],
+ "catalog_table": [
+  {
+   "id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "schema_id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "name": "acct",
+   "description": null,
+   "description_certified": false,
+   "pk": null,
+   "table_type": "base table",
+   "is_junction_table": false,
+   "imported_id": null,
+   "owner_id": null
+  },
+  {
+   "id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "schema_id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "name": "ar",
+   "description": null,
+   "description_certified": false,
+   "pk": null,
+   "table_type": "base table",
+   "is_junction_table": false,
+   "imported_id": null,
+   "owner_id": null
+  },
+  {
+   "id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "schema_id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "name": "cd",
+   "description": null,
+   "description_certified": false,
+   "pk": null,
+   "table_type": "base table",
+   "is_junction_table": false,
+   "imported_id": null,
+   "owner_id": null
+  },
+  {
+   "id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "schema_id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "name": "itm",
+   "description": null,
+   "description_certified": false,
+   "pk": null,
+   "table_type": "base table",
+   "is_junction_table": false,
+   "imported_id": null,
+   "owner_id": null
+  },
+  {
+   "id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "schema_id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "name": "loc",
+   "description": null,
+   "description_certified": false,
+   "pk": null,
+   "table_type": "base table",
+   "is_junction_table": false,
+   "imported_id": null,
+   "owner_id": null
+  },
+  {
+   "id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "schema_id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "name": "oh",
+   "description": null,
+   "description_certified": false,
+   "pk": null,
+   "table_type": "base table",
+   "is_junction_table": false,
+   "imported_id": null,
+   "owner_id": null
+  },
+  {
+   "id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "schema_id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "name": "ol",
+   "description": null,
+   "description_certified": false,
+   "pk": null,
+   "table_type": "base table",
+   "is_junction_table": false,
+   "imported_id": null,
+   "owner_id": null
+  },
+  {
+   "id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "schema_id": "ead2a719-825d-4697-960f-5d85ffaeb138",
+   "name": "shp",
+   "description": null,
+   "description_certified": false,
+   "pk": null,
+   "table_type": "base table",
+   "is_junction_table": false,
+   "imported_id": null,
+   "owner_id": null
+  }
+ ],
+ "catalog_column": [
+  {
+   "id": "6e6ba8fe-b4bb-4548-8844-34702748e6bc",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "name": "ltyp",
+   "description": "Single-character code indicating the type of location.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"S\", \"B\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 3,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.002,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "d8ec1249-4c5f-4d26-9bf8-fdd85c90dd7a",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "name": "loc_id",
+   "description": "Unique numeric identifier for a location.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[4003, 4006, 4009, 4012, 4015]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 1,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[4003, 4006, 4009, 4012, 4015, 4018, 4020, 4021, 4022, 4025, 4027, 4029, 4031, 4033, 4034, 4036, 4037, 4040, 4042, 4044]",
+   "is_not_useful": false
+  },
+  {
+   "id": "a25c76aa-90bb-4626-95e9-fefbd24d95e4",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "name": "cty",
+   "description": "Name of the city where the location is situated.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"Augusta\", \"Modesto\", \"Tallahassee\", \"Durham\", \"Hickory\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 4,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.047,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "7f0d2053-f75c-4221-84f5-3063b75cef4e",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "name": "doc",
+   "description": null,
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[3100168, 3100280, 3100332, 3100349, 3100406]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 1,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.307,
+   "distinct_values": "[3100001, 3100005, 3100008, 3100010, 3100012, 3100016, 3100020, 3100023, 3100026, 3100030, 3100032, 3100033, 3100037, 3100038, 3100040, 3100044, 3100045, 3100049, 3100053, 3100056]",
+   "is_not_useful": false
+  },
+  {
+   "id": "3cbda08e-7cb3-4eab-bfb8-1a5121a96ff0",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "name": "itm",
+   "description": null,
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"30-70369\", \"74-47736\", \"58-87155\", \"71-87763\", \"50-51013\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 3,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.457,
+   "distinct_values": "[\"10-43966\", \"10-66340\", \"10-78442\", \"10-83346\", \"11-14461\", \"11-19101\", \"11-25875\", \"11-27280\", \"11-33967\", \"11-45655\", \"11-62404\", \"11-75847\", \"11-82320\", \"11-83410\", \"11-91077\", \"12-17150\", \"12-19680\", \"12-29098\", \"12-33279\", \"12-47600\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "efca2804-4385-41c2-94e4-c9cd58caa5b8",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "name": "ln",
+   "description": "The sequential line number identifying an individual item within an order.",
+   "description_certified": false,
+   "data_type": "smallint",
+   "sample_values": "[1, 2, 3, 4, 5]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 2,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.008,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "ab4aacdf-3368-45fe-af8b-3661d198e393",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "name": "oq",
+   "description": "The quantity of units ordered for the line item.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[1, 2, 3, 6, 5]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 4,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.011,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "ac89daa7-029a-4086-924d-db7dded0f5cc",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "name": "shp_no",
+   "description": "Unique identifier assigned to each shipment.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"S7700003\", \"S7700004\", \"S7700005\", \"S7700007\", \"S7700010\"]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 1,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[\"S7700003\", \"S7700004\", \"S7700005\", \"S7700007\", \"S7700010\", \"S7700012\", \"S7700013\", \"S7700015\", \"S7700018\", \"S7700019\", \"S7700021\", \"S7700023\", \"S7700025\", \"S7700027\", \"S7700029\", \"S7700030\", \"S7700032\", \"S7700033\", \"S7700035\", \"S7700036\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "874766c5-3a25-4e96-96c5-9e88772ee386",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "name": "bt",
+   "description": null,
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"C531295\", \"C114377\", \"C288163\", \"C495510\", \"C167858\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 2,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.628,
+   "distinct_values": "[\"C101092\", \"C101501\", \"C101731\", \"C103294\", \"C103900\", \"C104281\", \"C104752\", \"C104796\", \"C105389\", \"C105929\", \"C106413\", \"C106553\", \"C106558\", \"C106628\", \"C106702\", \"C107018\", \"C107072\", \"C107828\", \"C108401\", \"C109352\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "2241a8fa-f44f-44ee-bf71-1ffe80b6ea45",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "name": "st_loc",
+   "description": null,
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[11103, 10321, 12798, 10606, 10657]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 3,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.716,
+   "distinct_values": "[4006, 4009, 4015, 4020, 4022, 4027, 4029, 4033, 4034, 4040, 4044, 4049, 4052, 4054, 4056, 4060, 4061, 4064, 4065, 4067]",
+   "is_not_useful": false
+  },
+  {
+   "id": "15b5a623-c1a8-48ff-b072-1d4388102772",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "name": "odt",
+   "description": "Order date stored as an integer in YYYYMMDD format.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[20241101, 20250425, 20250627, 20240329, 20240705]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 4,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.448,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "b997fa40-d333-4f5c-b72d-9f25ece432c4",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "name": "chnl",
+   "description": "Single-character code representing the channel associated with the order.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"W\", \"E\", \"P\", \"R\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 5,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.004,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "c9c0eb04-6584-4e7e-a5d0-2a17248448dd",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "name": "doc",
+   "description": "Numeric identifier for the document or order.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[3100001, 3100005, 3100008, 3100010, 3100012]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 1,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[3100001, 3100005, 3100008, 3100010, 3100012, 3100016, 3100020, 3100023, 3100026, 3100030, 3100032, 3100033, 3100037, 3100038, 3100040, 3100044, 3100045, 3100049, 3100053, 3100056]",
+   "is_not_useful": false
+  },
+  {
+   "id": "e576611a-426c-46d7-b124-0ef2daf4d80b",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "ar_no",
+   "description": "Unique numeric identifier for an accounts receivable transaction.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[510001, 510003, 510004, 510006, 510007]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 1,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[510001, 510003, 510004, 510006, 510007, 510008, 510009, 510011, 510013, 510015, 510016, 510017, 510018, 510020, 510022, 510023, 510025, 510026, 510028, 510029]",
+   "is_not_useful": false
+  },
+  {
+   "id": "86f71ab2-4b35-47ba-902b-a9e4863b9939",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "name": "itm_no",
+   "description": "Unique identifier code assigned to the item.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"45-13620\", \"67-79495\", \"63-33420\", \"87-16731\", \"69-38295\"]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 1,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[\"10-14535\", \"10-16624\", \"10-43966\", \"10-66340\", \"10-78442\", \"10-83346\", \"11-14461\", \"11-19101\", \"11-25875\", \"11-27280\", \"11-33967\", \"11-45655\", \"11-62404\", \"11-75847\", \"11-82320\", \"11-83410\", \"11-91077\", \"12-17150\", \"12-19680\", \"12-29098\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "58e20da8-1d21-44dd-8dc3-5655561a0ad6",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "bt",
+   "description": null,
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"C531295\", \"C288163\", \"C114377\", \"C431951\", \"C401976\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 4,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.561,
+   "distinct_values": "[\"C101092\", \"C101501\", \"C101731\", \"C103294\", \"C103900\", \"C104281\", \"C104752\", \"C104796\", \"C105389\", \"C105929\", \"C106413\", \"C106553\", \"C106558\", \"C106628\", \"C106702\", \"C107018\", \"C107072\", \"C107828\", \"C108401\", \"C109352\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "c27fb07a-5b2d-4948-94b4-60788edd798f",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "name": "acct_no",
+   "description": "Unique alphanumeric identifier assigned to the customer account.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"C817313\", \"C376032\", \"C558059\", \"C205480\", \"C298824\"]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 1,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[\"C101092\", \"C101501\", \"C101731\", \"C103294\", \"C103900\", \"C104281\", \"C104752\", \"C104796\", \"C105389\", \"C105929\", \"C106413\", \"C106553\", \"C106558\", \"C106628\", \"C106702\", \"C107018\", \"C107072\", \"C107828\", \"C108401\", \"C109352\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "52c91074-4f86-441e-a27b-925a5e74fdee",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "name": "crlim_c",
+   "description": "Credit limit amount for the account, stored as an integer in cents.",
+   "description_certified": false,
+   "data_type": "bigint",
+   "sample_values": "[500000, 25000000, 1500000, 4000000, 10000000]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 6,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.009,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "fa57dbd8-357e-47cb-889c-75adafcd1e84",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "adt",
+   "description": "Accounts receivable transaction date stored as an integer in YYYYMMDD format.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[20250724, 20251017, 20240826, 20251009, 20250623]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 5,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.446,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "dda5aca2-bca9-4979-9b48-ee5946b2632c",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "amt_c",
+   "description": "Monetary amount of the accounts receivable transaction expressed in cents.",
+   "description_certified": false,
+   "data_type": "bigint",
+   "sample_values": "[65477, 26331, 54899, 102726, 13881]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 6,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.981,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "9c7f2df9-abb5-4009-8de1-1f503276250d",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "name": "acct_no",
+   "description": null,
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"C860321\", \"C370437\", \"C693832\", \"C631640\", \"C761113\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 2,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.369,
+   "distinct_values": "[\"C101092\", \"C101501\", \"C101731\", \"C103294\", \"C103900\", \"C104281\", \"C104752\", \"C104796\", \"C105389\", \"C105929\", \"C106413\", \"C106553\", \"C106558\", \"C106628\", \"C106702\", \"C107018\", \"C107072\", \"C107828\", \"C108401\", \"C109352\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "8c871dae-4b4c-4ef9-b88f-8056d8ff8579",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "name": "up",
+   "description": "The price per single unit for the line item.",
+   "description_certified": false,
+   "data_type": "numeric",
+   "sample_values": "[21.7, 17.66, 18.48, 45.91, 42.75]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 6,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.924,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "e0b4ad34-a730-4368-a8be-77fe7f8eeef4",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "name": "dpct",
+   "description": "The percentage discount applied to the line item.",
+   "description_certified": false,
+   "data_type": "numeric",
+   "sample_values": "[0, 2, 5, 3, 12.5]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 7,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.016,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "0572511a-6719-4742-b474-bcc1dd29e4f6",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "name": "doc",
+   "description": null,
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[3100061, 3100073, 3100144, 3100147, 3100151]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 2,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.892,
+   "distinct_values": "[3100001, 3100005, 3100008, 3100010, 3100016, 3100020, 3100026, 3100030, 3100032, 3100033, 3100037, 3100038, 3100040, 3100044, 3100045, 3100049, 3100053, 3100057, 3100061, 3100064]",
+   "is_not_useful": false
+  },
+  {
+   "id": "444fdda0-cf20-4584-a8a7-0a7cfc97d5ff",
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "name": "dsc",
+   "description": "The human-readable business description corresponding to the lookup code.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"Healthcare\", \"Education\", \"Government\", \"Industrial / manufacturing\", \"Hospitality\"]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 4,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[\"Atlanta GA\", \"Cancelled\", \"Can liners\", \"Columbus OH\", \"Credit hold\", \"Dallas TX\", \"EDI\", \"Education\", \"Equipment and parts\", \"Field rep\", \"Foodservice disposables\", \"Government\", \"Healthcare\", \"Hospitality\", \"Industrial / manufacturing\", \"Internal / test account\", \"Invoiced\", \"Janitorial chemicals\", \"Open\", \"Paper products\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "43229765-d0b9-4085-9ef2-e1c2f04545eb",
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "name": "fld",
+   "description": "The abbreviated name of the field within the table to which the lookup code applies.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"seg\", \"cls\", \"sts\", \"chnl\", \"whs\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 2,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.2,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "13f14212-1e0b-4542-8111-7d3a40d9ed8b",
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "name": "tbl",
+   "description": "The abbreviated name of the table to which the lookup code applies.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"oh\", \"acct\", \"itm\", \"shp\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 1,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.16,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "410bc7be-2e15-4f79-85eb-dc098bb391db",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "name": "sq",
+   "description": "The quantity of units shipped for the line item.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[1, 2, 0, 3, 4]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 5,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.016,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "a512945e-3a1c-461f-8269-5f57cc4f509c",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "name": "sdt",
+   "description": "Shipment date stored as an integer in YYYYMMDD format.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[20250724, 20251017, 20241210, 20240826, 20251009]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 4,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.433,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "917a0cf0-f15c-45ab-b465-33c9ac598691",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "name": "prnt_no",
+   "description": null,
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"C392044\", \"C622720\", \"C125347\", \"C756297\", \"C115065\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 3,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.21868787276341947,
+   "distinct_values": "[\"C106553\", \"C106558\", \"C109352\", \"C115065\", \"C118360\", \"C125347\", \"C125816\", \"C135280\", \"C135341\", \"C137616\", \"C162385\", \"C165548\", \"C167686\", \"C174041\", \"C185984\", \"C188146\", \"C189891\", \"C203209\", \"C209332\", \"C236210\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "12be4c0c-b00b-4a19-9f8c-5038e19f02ba",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "name": "opn_dt",
+   "description": "Date the account was opened, stored as an integer in YYYYMMDD format.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[20160412, 20230812, 20231115, 20241012, 20141226]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 7,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.909,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "0f3853ab-2825-4440-8b62-f089729be043",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "name": "rgn",
+   "description": "Two-character code denoting the geographic region of the account.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"SE\", \"MW\", \"WE\", \"SC\", \"NE\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 4,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.005,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "77ee2f20-0b99-4266-a8fb-7a8cea528093",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "name": "seg",
+   "description": "Two-character code representing the industry or business segment of the account.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"IN\", \"HC\", \"ED\", \"GV\", \"HO\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 5,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.005,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "28cd9840-2b56-4495-b489-23b2445fa89a",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "name": "sts",
+   "description": "Single-character code indicating the current status of the account.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"A\", \"C\", \"H\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 8,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.003,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "a3a147e5-71df-4ad8-81f0-e57cda69b9dc",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "name": "carr",
+   "description": "Code identifying the shipping carrier used for the shipment.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"LTL4\", \"OWN1\", \"UPSG\", \"LTL2\", \"OWN3\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 5,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.009,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "04101ff9-b372-4957-bfb2-ad62eaae2ec8",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "name": "wt",
+   "description": "Weight of the shipment.",
+   "description_certified": false,
+   "data_type": "numeric",
+   "sample_values": "[19.4, 58.2, 1, 77.6, 116.4]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 6,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.873,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "c79c5bbd-e374-403e-bf91-3c23ed9b3d50",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "name": "frt_c",
+   "description": "Freight cost or charge for the shipment stored as an integer.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[0, 3024, 8169, 6334, 3464]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 7,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.472,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "8ab0e137-8d01-4c08-bb04-5a6dc04ae3ab",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "name": "st",
+   "description": "Two-letter US state abbreviation for the location.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"GA\", \"NC\", \"CA\", \"OH\", \"TX\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 5,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.015,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "efbe4e42-54d6-474d-940a-b832747f0931",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "name": "zip5",
+   "description": "Five-digit US postal ZIP code for the location.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"37832\", \"94487\", \"99164\", \"54498\", \"89481\"]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 6,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.996,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "c035527f-5f9f-44a0-bc2e-ca194ae4ab20",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "name": "lst_prc",
+   "description": "Standard list price for the item.",
+   "description_certified": false,
+   "data_type": "numeric",
+   "sample_values": "[23.26, 23.68, 32.12, 39.76, 41.98]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 6,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.9544444444444444,
+   "distinct_values": "[6.65, 6.66, 6.97, 6.99, 7.26, 7.56, 7.8, 8.13, 8.15, 8.6, 8.91, 9.04, 9.08, 9.17, 9.28, 9.34, 9.38, 9.48, 9.67, 10]",
+   "is_not_useful": false
+  },
+  {
+   "id": "3253a61b-2c65-4768-92dc-5590b60347aa",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "name": "pro",
+   "description": "Alphanumeric code identifying a promotional campaign or seasonal period.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"Q4FRT\", \"BTS25\", \"Q4F25\", \"SPR25\", \"BTS24\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 7,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.10526315789473684,
+   "distinct_values": "[\"BTS24\", \"BTS25\", \"GRN10\", \"NEWCST\", \"Q4F25\", \"Q4FRT\", \"SPR24\", \"SPR25\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "a7f06aea-38b4-43f2-a06b-eea4c8109320",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "name": "whs",
+   "description": "The character code identifying a warehouse.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"01\", \"03\", \"11\", \"07\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 3,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.004,
+   "distinct_values": "[\"01\", \"03\", \"07\", \"11\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "6f9aafcb-a6e6-4056-bff8-c6ab53db864b",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "name": "sts",
+   "description": "Single-character code indicating the status of the document.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"I\", \"X\", \"S\", \"H\", \"O\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 6,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.005,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "2eba18f4-2248-41ba-8ea2-89a6131d9925",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "name": "tot_c",
+   "description": "Total amount for the document stored as an integer.",
+   "description_certified": false,
+   "data_type": "bigint",
+   "sample_values": "[204716, 111286, 75913, 1595, 28545]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 8,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.996,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "158fe2b3-48a0-4a3b-90f7-c5d670de459b",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "ref_ar",
+   "description": null,
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[510118.0, 510128.0, 510176.0, 510198.0, 510220.0]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 9,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[510118, 510128, 510176, 510198, 510220, 510234, 510237, 510251, 510301, 510330, 510339, 510451, 510474, 510506, 510517, 510547, 510563, 510575, 510612, 510644]",
+   "is_not_useful": false
+  },
+  {
+   "id": "aeecb4cf-4a92-4c8d-9c54-b4efa9b5c231",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "shp_no",
+   "description": null,
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"S7700003\", \"S7700004\", \"S7700005\", \"S7700007\", \"S7700010\"]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 3,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[\"S7700003\", \"S7700004\", \"S7700005\", \"S7700007\", \"S7700010\", \"S7700012\", \"S7700013\", \"S7700015\", \"S7700018\", \"S7700019\", \"S7700021\", \"S7700023\", \"S7700025\", \"S7700027\", \"S7700029\", \"S7700030\", \"S7700032\", \"S7700033\", \"S7700035\", \"S7700036\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "0bd96071-610c-4a3a-925c-2477a30d864b",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "name": "acct_nm",
+   "description": "Business or organization name associated with the account.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"Harbor Care Center\", \"Sterling Packaging Co\", \"Riverbend Fabrication\", \"Silverlake Care Center\", \"Harbor University\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 2,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.872,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "f167a31e-6645-44d6-91fb-ac2ba9dab11f",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "due",
+   "description": "Payment due date for the accounts receivable transaction stored as an integer in YYYYMMDD format.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[20250823, 20250109, 20260118, 20251009, 20251127]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 7,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.478,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "882db424-0a6b-461f-ba72-095a42d99ec5",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "pdt",
+   "description": "Payment date for the accounts receivable transaction stored in YYYYMMDD format.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[20251231.0, 20251014.0, 20251128.0, 20251114.0, 20250616.0]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 8,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.5481798715203426,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "1a0851ed-5844-440c-a879-7ec3ae0827f9",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "name": "typ",
+   "description": "Character code indicating the accounts receivable document type, such as invoice (IN), credit memo (CM), or debit memo (DM).",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"IN\", \"CM\", \"DM\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 2,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.003,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "62f3bf67-eabf-4579-aded-ad05e75abf07",
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "name": "cd",
+   "description": "The short lookup code value used for the specified table and field.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"HC\", \"ED\", \"GV\", \"IN\", \"HO\"]",
+   "format": null,
+   "is_unique": true,
+   "is_nullable": true,
+   "ordinal_position": 3,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 1.0,
+   "distinct_values": "[\"01\", \"03\", \"07\", \"11\", \"CL\", \"E\", \"ED\", \"EQ\", \"FS\", \"GV\", \"H\", \"HC\", \"HO\", \"I\", \"IN\", \"JN\", \"O\", \"P\", \"PP\", \"R\"]",
+   "is_not_useful": false
+  },
+  {
+   "id": "008eb82a-92eb-4dbb-9168-ca6cf6b073cc",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "name": "dsc",
+   "description": "Text description detailing the name and specifications of the item.",
+   "description_certified": false,
+   "data_type": "character varying",
+   "sample_values": "[\"Liner 16gal 6mic\", \"Liner 33gal 1.2mil Pro\", \"Liner 55gal 2mil\", \"Liner 60gal Blk\", \"Bath Tissue 2-ply\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 2,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.17666666666666667,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "4aa3a8cd-440c-4d69-a64b-1ad410f6f28d",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "name": "cls",
+   "description": "Two-character classification code categorizing the item.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"PP\", \"JN\", \"SF\", \"CL\", \"EQ\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 3,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.006666666666666667,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "c0647fb7-cff2-4395-aec2-776910eeb330",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "name": "uom",
+   "description": "Two-character unit of measure code indicating the standard packaging or selling unit for the item.",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"CS\", \"BX\", \"EA\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 4,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.0033333333333333335,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "517c388f-65a1-460f-8c9e-bc3275fbd1fb",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "name": "pk_qty",
+   "description": "Quantity of individual units contained in a single pack of the item.",
+   "description_certified": false,
+   "data_type": "integer",
+   "sample_values": "[12, 6, 1, 100, 500]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 5,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.017777777777777778,
+   "distinct_values": null,
+   "is_not_useful": false
+  },
+  {
+   "id": "1bebc66a-8d06-40d7-9c34-37bf3409b4da",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "name": "act_fl",
+   "description": "Single-character flag indicating whether the item is currently active ('Y') or inactive ('N').",
+   "description_certified": false,
+   "data_type": "character",
+   "sample_values": "[\"Y\", \"N\"]",
+   "format": null,
+   "is_unique": false,
+   "is_nullable": true,
+   "ordinal_position": 7,
+   "imported_id": null,
+   "pii_processed": false,
+   "distinct_ratio": 0.0022222222222222222,
+   "distinct_values": null,
+   "is_not_useful": false
+  }
+ ],
+ "column__foreign_key": [],
+ "column__join": [],
+ "column__union": [],
+ "table__join": [],
+ "term": [
+  {
+   "id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7",
+   "name": "Customer Account",
+   "description": "Represents a customer business or organization account, including its identification, geographic region, business segment, credit limit, opening date, and current status.",
+   "source": "semantic",
+   "synonyms": [],
+   "name_certified": false,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:35:09.063646+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null,
+   "generation_status": "generated",
+   "generation_note": null
+  },
+  {
+   "id": "3b7118ca-e385-4afa-8b8d-653138aee2bb",
+   "name": "Accounts Receivable Transaction",
+   "description": "A financial transaction representing amounts owed by customers, including invoices, credit memos, and debit memos.",
+   "source": "semantic",
+   "synonyms": [],
+   "name_certified": false,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:35:16.262657+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null,
+   "generation_status": "generated",
+   "generation_note": null
+  },
+  {
+   "id": "12569daf-b19c-4530-bae7-3cd6d5fdb56a",
+   "name": "Lookup Code",
+   "description": "A reference lookup code and its human-readable business description applicable to a specific table and field.",
+   "source": "semantic",
+   "synonyms": [],
+   "name_certified": false,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:35:16.644406+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null,
+   "generation_status": "generated",
+   "generation_note": null
+  },
+  {
+   "id": "2c377ecd-82d8-470a-8785-7b55451c3ef4",
+   "name": "Item",
+   "description": "A product or inventory item with its specifications, packaging details, pricing, and active status.",
+   "source": "semantic",
+   "synonyms": [],
+   "name_certified": false,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:35:43.977590+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null,
+   "generation_status": "generated",
+   "generation_note": null
+  },
+  {
+   "id": "cfdea6b1-5ac6-4ad0-af63-26a0b9b876b5",
+   "name": "Location",
+   "description": "A physical geographic place or facility characterized by its type and address components.",
+   "source": "semantic",
+   "synonyms": [],
+   "name_certified": false,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:35:44.386790+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null,
+   "generation_status": "generated",
+   "generation_note": null
+  },
+  {
+   "id": "11eae925-4b4a-4549-b897-560050e81638",
+   "name": "Order Header",
+   "description": "Header-level information for an order document, including its identifier, date, channel, status, and total amount.",
+   "source": "semantic",
+   "synonyms": [],
+   "name_certified": false,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:36:09.706194+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null,
+   "generation_status": "generated",
+   "generation_note": null
+  },
+  {
+   "id": "827d4867-92f6-4be7-bf8c-1b36d4ab4c12",
+   "name": "Order Line",
+   "description": "An individual item entry within an order detailing quantities, pricing, and discounts.",
+   "source": "semantic",
+   "synonyms": [],
+   "name_certified": false,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:36:19.167406+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null,
+   "generation_status": "generated",
+   "generation_note": null
+  },
+  {
+   "id": "b172c15c-029d-490a-8e3d-0b382b7c087c",
+   "name": "Shipment",
+   "description": "A record of a shipment of goods transported via a shipping carrier, including its date, weight, and freight cost.",
+   "source": "semantic",
+   "synonyms": [],
+   "name_certified": false,
+   "description_certified": false,
+   "imported_id": null,
+   "owner_id": null,
+   "created": "2026-12-09 05:36:35.793322+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null,
+   "generation_status": "generated",
+   "generation_note": null
+  }
+ ],
+ "table__term": [
+  {
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "term_id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7"
+  },
+  {
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "term_id": "3b7118ca-e385-4afa-8b8d-653138aee2bb"
+  },
+  {
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "term_id": "12569daf-b19c-4530-bae7-3cd6d5fdb56a"
+  },
+  {
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "term_id": "2c377ecd-82d8-470a-8785-7b55451c3ef4"
+  },
+  {
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "term_id": "cfdea6b1-5ac6-4ad0-af63-26a0b9b876b5"
+  },
+  {
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "term_id": "11eae925-4b4a-4549-b897-560050e81638"
+  },
+  {
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "term_id": "827d4867-92f6-4be7-bf8c-1b36d4ab4c12"
+  },
+  {
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "term_id": "b172c15c-029d-490a-8e3d-0b382b7c087c"
+  }
+ ],
+ "term_family": [],
+ "term__term_family": [],
+ "column_attribute": [
+  {
+   "id": "079ae6cf-35f7-4bcc-a521-feab1ddce471",
+   "name": "Table Name",
+   "description": "Identifies the short name of the target table where this reference code is used.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "tbl",
+   "term_name": "Lookup Code",
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.656729+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "48c478e6-d857-4148-b5a7-dd79b7c56705",
+   "name": "Field Name",
+   "description": "Specifies the abbreviated attribute name within the target table that uses this reference code.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "fld",
+   "term_name": "Lookup Code",
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.667209+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "5ee81805-12e1-4bd4-88a2-21463d50b41b",
+   "name": "Code Value",
+   "description": "Represents the short reference code value defined for a specific table and attribute.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "cd",
+   "term_name": "Lookup Code",
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.676077+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "e7bb99c6-6228-4106-b868-b1fa2dd8530c",
+   "name": "Code Description",
+   "description": "Provides the readable business label that explains the meaning of the reference code.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "dsc",
+   "term_name": "Lookup Code",
+   "table_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.679577+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "66970dbc-d91e-421c-9e71-8be3485f983b",
+   "name": "Item Number",
+   "description": "Uniquely identifies an item and serves as the reference linking it to associated order lines.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "itm_no",
+   "term_name": "Item",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:43.982769+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "a6f8bb15-bbbc-4167-9437-05b2c0fe3122",
+   "name": "Description",
+   "description": "Provides the product name along with key specifications for the item.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "dsc",
+   "term_name": "Item",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:43.986205+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "aa96028a-01ce-4aac-bd83-a452eba148e7",
+   "name": "Classification Code",
+   "description": "Groups the item into a product category using a two-character code.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "cls",
+   "term_name": "Item",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:43.989570+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "9d01ffc9-9335-47e3-b692-04b0db8352a3",
+   "name": "Location ID",
+   "description": "Uniquely identifies each physical location with an integer key that links other business records to that place.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "loc_id",
+   "term_name": "Location",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:44.394368+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "60c9c9cf-b213-4177-84e1-82509bbb3734",
+   "name": "Location Type Code",
+   "description": "Categorizes the facility or place using a single-character code such as S or B.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "ltyp",
+   "term_name": "Location",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:44.414925+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "3b6f0638-1ad0-4c62-a202-c5edb2879081",
+   "name": "City",
+   "description": "Captures the city name portion of the physical location's address.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "cty",
+   "term_name": "Location",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:44.419570+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "156998af-b455-4d76-951b-3118253dd60a",
+   "name": "State",
+   "description": "Denotes the US state of the location as a two-letter alphabetic abbreviation.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "st",
+   "term_name": "Location",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:44.423081+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "ec6f6ccd-f01c-45d2-89a6-e533fe355eef",
+   "name": "ZIP Code",
+   "description": "Represents the five-digit US postal code assigned to the location's address.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "zip5",
+   "term_name": "Location",
+   "table_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:44.426264+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a",
+   "name": "Account Number",
+   "description": "The unique alphanumeric code identifying a customer account and linking it to related accounts, locations, and billing records.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "acct_no",
+   "term_name": "Customer Account",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:09.070264+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "b70eb2b3-1dc3-4d0d-9b6a-dbc66c817cf3",
+   "name": "Account Name",
+   "description": "The name of the company or organization that holds the customer account.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "acct_nm",
+   "term_name": "Customer Account",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:09.075219+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "0ca9784b-eb67-426f-918b-e10dfe11a122",
+   "name": "Line Number",
+   "description": "Sequential integer position that uniquely distinguishes each item entry within an order.",
+   "datatype": "smallint",
+   "source": "semantic",
+   "source_column": "ln",
+   "term_name": "Order Line",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:19.172329+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "ce2944ea-47ac-47e5-b8c0-9270ec6d8b4f",
+   "name": "Ordered Quantity",
+   "description": "Total count of units requested on this order line.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "oq",
+   "term_name": "Order Line",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:19.175442+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "43e89d31-84c0-4aaf-b2ae-b1519b6b0e93",
+   "name": "Shipped Quantity",
+   "description": "Count of units actually dispatched to fulfill this order line.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "sq",
+   "term_name": "Order Line",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:19.178510+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "c4f3004f-5675-4a7e-b2e8-5d6a2345c230",
+   "name": "Unit Price",
+   "description": "Amount charged for each individual unit on this order line.",
+   "datatype": "numeric",
+   "source": "semantic",
+   "source_column": "up",
+   "term_name": "Order Line",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:19.181552+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "e0cc222c-a7d9-4e0e-b585-950e5c40a106",
+   "name": "Discount Percentage",
+   "description": "Percentage price reduction granted on this order line.",
+   "datatype": "numeric",
+   "source": "semantic",
+   "source_column": "dpct",
+   "term_name": "Order Line",
+   "table_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:19.184417+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd",
+   "name": "Document ID",
+   "description": "Uniquely identifies each order header with a numeric key that links it to its associated order lines and shipments.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "doc",
+   "term_name": "Order Header",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:09.711264+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "9eae871a-e621-4036-a1dd-0a15c2764fee",
+   "name": "Order Date",
+   "description": "Captures the calendar date of the order, formatted as an integer in YYYYMMDD format.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "odt",
+   "term_name": "Order Header",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:09.714426+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "bae36dca-272f-49a7-ac09-45df8e880d40",
+   "name": "Channel Code",
+   "description": "Classifies the channel for the order using a single-character code such as W, E, P, or R.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "chnl",
+   "term_name": "Order Header",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:09.717368+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "53c9f4d9-99e4-4461-be26-8133a1ddd333",
+   "name": "Status Code",
+   "description": "Denotes the current state of the order using a single-character code such as I, X, S, H, or O.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "sts",
+   "term_name": "Order Header",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:09.720335+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "14f78916-9dc5-46b6-8627-66d1be65c829",
+   "name": "Shipment Number",
+   "description": "Uniquely identifies a shipment of goods and connects it to related accounts receivable records.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "shp_no",
+   "term_name": "Shipment",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:35.798300+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "df441fb7-9509-42e4-a846-8a5ef2f76ed8",
+   "name": "Shipment Date",
+   "description": "Records the calendar date the shipment took place, represented as an integer in YYYYMMDD format.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "sdt",
+   "term_name": "Shipment",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:35.801521+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "f40ec766-c8cc-4451-91b0-81870c107f8a",
+   "name": "Shipping Carrier Code",
+   "description": "Designates the shipping carrier responsible for transporting the shipment through an alphanumeric code.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "carr",
+   "term_name": "Shipment",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:35.804639+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "e59d4995-48e5-460d-b22b-02b48e054ee5",
+   "name": "Shipment Weight",
+   "description": "Measures the numeric weight of the goods transported in the shipment.",
+   "datatype": "numeric",
+   "source": "semantic",
+   "source_column": "wt",
+   "term_name": "Shipment",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:35.807511+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "7912c996-bdc9-49dd-9b23-e2d9a07604da",
+   "name": "Accounts Receivable Number",
+   "description": "Uniquely identifies a customer receivable entry by number and allows related receivable records to link back to it.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "ar_no",
+   "term_name": "Accounts Receivable Transaction",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.267789+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "dcab19fa-22e9-4f3e-9d9d-a973b236ac0a",
+   "name": "Document Type",
+   "description": "Classifies the receivable entry using a two-letter code distinguishing invoices (IN), credit memos (CM), and debit memos (DM).",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "typ",
+   "term_name": "Accounts Receivable Transaction",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.271089+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "b5485c7e-d640-45c9-9a12-a6f34d05ad72",
+   "name": "Transaction Date",
+   "description": "Records the calendar date on which the customer receivable entry occurred, formatted as an eight-digit YYYYMMDD integer.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "adt",
+   "term_name": "Accounts Receivable Transaction",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.274253+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "dbfc0589-7720-4de6-b2a8-47c3cda6df4e",
+   "name": "Transaction Amount In Cents",
+   "description": "Captures the total financial value of the customer receivable entry, measured in cents as a whole number.",
+   "datatype": "bigint",
+   "source": "semantic",
+   "source_column": "amt_c",
+   "term_name": "Accounts Receivable Transaction",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.277392+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "51df0588-8deb-4e3f-b9a6-fadca6b6aaa6",
+   "name": "Payment Due Date",
+   "description": "Specifies the deadline by which customer payment is expected for the receivable entry, formatted as a YYYYMMDD integer.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "due",
+   "term_name": "Accounts Receivable Transaction",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.280546+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "d88a0d24-bd70-4126-920e-49df26ef607c",
+   "name": "Payment Date",
+   "description": "Indicates the calendar date when payment was received for the receivable entry, formatted as YYYYMMDD.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "pdt",
+   "term_name": "Accounts Receivable Transaction",
+   "table_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:16.283642+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "66b914e7-4fd7-48be-907a-106110d20b86",
+   "name": "Region Code",
+   "description": "A two-character code specifying the geographic area assigned to the customer account.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "rgn",
+   "term_name": "Customer Account",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:09.078485+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "9d2c1aed-c0f6-4630-9066-8215e4fe6752",
+   "name": "Segment Code",
+   "description": "A two-character code classifying the customer account by its industry or business segment.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "seg",
+   "term_name": "Customer Account",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:09.081692+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "3b4a9cb9-18c6-441a-8140-f5057520ef27",
+   "name": "Credit Limit",
+   "description": "The maximum credit allowance granted to the customer account, expressed as an integer value in cents.",
+   "datatype": "bigint",
+   "source": "semantic",
+   "source_column": "crlim_c",
+   "term_name": "Customer Account",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:09.084810+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "09d1faf0-5157-45ad-b741-c50e23725a56",
+   "name": "Open Date",
+   "description": "The date on which the customer account was established, formatted as an integer in YYYYMMDD format.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "opn_dt",
+   "term_name": "Customer Account",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:09.087739+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "a71a23c6-9049-430a-9d28-192bbc7bafd6",
+   "name": "Account Status",
+   "description": "A single-character code reflecting the current state of the customer account, such as A, C, or H.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "sts",
+   "term_name": "Customer Account",
+   "table_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:09.090708+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "347e4c90-2c36-4175-a933-08ed5cf14a31",
+   "name": "Unit Of Measure",
+   "description": "Defines the item's standard packaging or selling unit of measure using a two-character code.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "uom",
+   "term_name": "Item",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:43.993162+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "39fefa5f-c212-4036-9ced-9bb8cf142759",
+   "name": "Pack Quantity",
+   "description": "Counts how many individual pieces are bundled within one pack of the item.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "pk_qty",
+   "term_name": "Item",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:43.996767+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "4cda3905-5d1f-40ff-ab79-d839bceb2c8b",
+   "name": "List Price",
+   "description": "Records the standard list price established for the item.",
+   "datatype": "numeric",
+   "source": "semantic",
+   "source_column": "lst_prc",
+   "term_name": "Item",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:44.000217+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "df7758dd-9288-4298-9aad-c643068c39c3",
+   "name": "Active Flag",
+   "description": "Shows whether the item is active or inactive, formatted as a single character ('Y' for active or 'N' for inactive).",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "act_fl",
+   "term_name": "Item",
+   "table_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:35:44.003441+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "3043a109-5181-48d4-875c-a74f302cabe2",
+   "name": "Total Amount",
+   "description": "Represents the aggregate total value for the order, recorded as a whole integer.",
+   "datatype": "bigint",
+   "source": "semantic",
+   "source_column": "tot_c",
+   "term_name": "Order Header",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:09.723869+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "086c2da9-2ef4-43cf-8617-d1c4c786751f",
+   "name": "pro",
+   "description": "Specifies the promotional campaign or seasonal period attached to the order as an alphanumeric code such as Q4FRT or BTS25.",
+   "datatype": "character varying",
+   "source": "semantic",
+   "source_column": "pro",
+   "term_name": "Order Header",
+   "table_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:37:39.352640+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "2358ad81-86b2-4eff-a0d1-c37c995238c5",
+   "name": "Freight Cost",
+   "description": "Represents the freight charge associated with transporting the shipment, expressed as an integer.",
+   "datatype": "integer",
+   "source": "semantic",
+   "source_column": "frt_c",
+   "term_name": "Shipment",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:36:35.810194+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  },
+  {
+   "id": "d21c53d4-634d-4e07-8ce9-6420955fbdcc",
+   "name": "whs",
+   "description": "Identifies the warehouse linked to the shipment using a character code.",
+   "datatype": "character",
+   "source": "semantic",
+   "source_column": "whs",
+   "term_name": "Shipment",
+   "table_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "certified": false,
+   "description_suggestion": null,
+   "imported_id": null,
+   "pii_processed": false,
+   "created": "2026-12-09 05:37:46.123935+00:00",
+   "modified": null,
+   "created_by": null,
+   "modified_by": null
+  }
+ ],
+ "column__has_attribute": [
+  {
+   "column_id": "c27fb07a-5b2d-4948-94b4-60788edd798f",
+   "attribute_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a"
+  },
+  {
+   "column_id": "0bd96071-610c-4a3a-925c-2477a30d864b",
+   "attribute_id": "b70eb2b3-1dc3-4d0d-9b6a-dbc66c817cf3"
+  },
+  {
+   "column_id": "0f3853ab-2825-4440-8b62-f089729be043",
+   "attribute_id": "66b914e7-4fd7-48be-907a-106110d20b86"
+  },
+  {
+   "column_id": "77ee2f20-0b99-4266-a8fb-7a8cea528093",
+   "attribute_id": "9d2c1aed-c0f6-4630-9066-8215e4fe6752"
+  },
+  {
+   "column_id": "52c91074-4f86-441e-a27b-925a5e74fdee",
+   "attribute_id": "3b4a9cb9-18c6-441a-8140-f5057520ef27"
+  },
+  {
+   "column_id": "12be4c0c-b00b-4a19-9f8c-5038e19f02ba",
+   "attribute_id": "09d1faf0-5157-45ad-b741-c50e23725a56"
+  },
+  {
+   "column_id": "28cd9840-2b56-4495-b489-23b2445fa89a",
+   "attribute_id": "a71a23c6-9049-430a-9d28-192bbc7bafd6"
+  },
+  {
+   "column_id": "e576611a-426c-46d7-b124-0ef2daf4d80b",
+   "attribute_id": "7912c996-bdc9-49dd-9b23-e2d9a07604da"
+  },
+  {
+   "column_id": "1a0851ed-5844-440c-a879-7ec3ae0827f9",
+   "attribute_id": "dcab19fa-22e9-4f3e-9d9d-a973b236ac0a"
+  },
+  {
+   "column_id": "fa57dbd8-357e-47cb-889c-75adafcd1e84",
+   "attribute_id": "b5485c7e-d640-45c9-9a12-a6f34d05ad72"
+  },
+  {
+   "column_id": "dda5aca2-bca9-4979-9b48-ee5946b2632c",
+   "attribute_id": "dbfc0589-7720-4de6-b2a8-47c3cda6df4e"
+  },
+  {
+   "column_id": "f167a31e-6645-44d6-91fb-ac2ba9dab11f",
+   "attribute_id": "51df0588-8deb-4e3f-b9a6-fadca6b6aaa6"
+  },
+  {
+   "column_id": "882db424-0a6b-461f-ba72-095a42d99ec5",
+   "attribute_id": "d88a0d24-bd70-4126-920e-49df26ef607c"
+  },
+  {
+   "column_id": "13f14212-1e0b-4542-8111-7d3a40d9ed8b",
+   "attribute_id": "079ae6cf-35f7-4bcc-a521-feab1ddce471"
+  },
+  {
+   "column_id": "43229765-d0b9-4085-9ef2-e1c2f04545eb",
+   "attribute_id": "48c478e6-d857-4148-b5a7-dd79b7c56705"
+  },
+  {
+   "column_id": "62f3bf67-eabf-4579-aded-ad05e75abf07",
+   "attribute_id": "5ee81805-12e1-4bd4-88a2-21463d50b41b"
+  },
+  {
+   "column_id": "444fdda0-cf20-4584-a8a7-0a7cfc97d5ff",
+   "attribute_id": "e7bb99c6-6228-4106-b868-b1fa2dd8530c"
+  },
+  {
+   "column_id": "86f71ab2-4b35-47ba-902b-a9e4863b9939",
+   "attribute_id": "66970dbc-d91e-421c-9e71-8be3485f983b"
+  },
+  {
+   "column_id": "008eb82a-92eb-4dbb-9168-ca6cf6b073cc",
+   "attribute_id": "a6f8bb15-bbbc-4167-9437-05b2c0fe3122"
+  },
+  {
+   "column_id": "4aa3a8cd-440c-4d69-a64b-1ad410f6f28d",
+   "attribute_id": "aa96028a-01ce-4aac-bd83-a452eba148e7"
+  },
+  {
+   "column_id": "c0647fb7-cff2-4395-aec2-776910eeb330",
+   "attribute_id": "347e4c90-2c36-4175-a933-08ed5cf14a31"
+  },
+  {
+   "column_id": "517c388f-65a1-460f-8c9e-bc3275fbd1fb",
+   "attribute_id": "39fefa5f-c212-4036-9ced-9bb8cf142759"
+  },
+  {
+   "column_id": "c035527f-5f9f-44a0-bc2e-ca194ae4ab20",
+   "attribute_id": "4cda3905-5d1f-40ff-ab79-d839bceb2c8b"
+  },
+  {
+   "column_id": "1bebc66a-8d06-40d7-9c34-37bf3409b4da",
+   "attribute_id": "df7758dd-9288-4298-9aad-c643068c39c3"
+  },
+  {
+   "column_id": "d8ec1249-4c5f-4d26-9bf8-fdd85c90dd7a",
+   "attribute_id": "9d01ffc9-9335-47e3-b692-04b0db8352a3"
+  },
+  {
+   "column_id": "6e6ba8fe-b4bb-4548-8844-34702748e6bc",
+   "attribute_id": "60c9c9cf-b213-4177-84e1-82509bbb3734"
+  },
+  {
+   "column_id": "a25c76aa-90bb-4626-95e9-fefbd24d95e4",
+   "attribute_id": "3b6f0638-1ad0-4c62-a202-c5edb2879081"
+  },
+  {
+   "column_id": "8ab0e137-8d01-4c08-bb04-5a6dc04ae3ab",
+   "attribute_id": "156998af-b455-4d76-951b-3118253dd60a"
+  },
+  {
+   "column_id": "efbe4e42-54d6-474d-940a-b832747f0931",
+   "attribute_id": "ec6f6ccd-f01c-45d2-89a6-e533fe355eef"
+  },
+  {
+   "column_id": "c9c0eb04-6584-4e7e-a5d0-2a17248448dd",
+   "attribute_id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd"
+  },
+  {
+   "column_id": "15b5a623-c1a8-48ff-b072-1d4388102772",
+   "attribute_id": "9eae871a-e621-4036-a1dd-0a15c2764fee"
+  },
+  {
+   "column_id": "b997fa40-d333-4f5c-b72d-9f25ece432c4",
+   "attribute_id": "bae36dca-272f-49a7-ac09-45df8e880d40"
+  },
+  {
+   "column_id": "6f9aafcb-a6e6-4056-bff8-c6ab53db864b",
+   "attribute_id": "53c9f4d9-99e4-4461-be26-8133a1ddd333"
+  },
+  {
+   "column_id": "2eba18f4-2248-41ba-8ea2-89a6131d9925",
+   "attribute_id": "3043a109-5181-48d4-875c-a74f302cabe2"
+  },
+  {
+   "column_id": "efca2804-4385-41c2-94e4-c9cd58caa5b8",
+   "attribute_id": "0ca9784b-eb67-426f-918b-e10dfe11a122"
+  },
+  {
+   "column_id": "ab4aacdf-3368-45fe-af8b-3661d198e393",
+   "attribute_id": "ce2944ea-47ac-47e5-b8c0-9270ec6d8b4f"
+  },
+  {
+   "column_id": "410bc7be-2e15-4f79-85eb-dc098bb391db",
+   "attribute_id": "43e89d31-84c0-4aaf-b2ae-b1519b6b0e93"
+  },
+  {
+   "column_id": "8c871dae-4b4c-4ef9-b88f-8056d8ff8579",
+   "attribute_id": "c4f3004f-5675-4a7e-b2e8-5d6a2345c230"
+  },
+  {
+   "column_id": "e0b4ad34-a730-4368-a8be-77fe7f8eeef4",
+   "attribute_id": "e0cc222c-a7d9-4e0e-b585-950e5c40a106"
+  },
+  {
+   "column_id": "ac89daa7-029a-4086-924d-db7dded0f5cc",
+   "attribute_id": "14f78916-9dc5-46b6-8627-66d1be65c829"
+  },
+  {
+   "column_id": "a512945e-3a1c-461f-8269-5f57cc4f509c",
+   "attribute_id": "df441fb7-9509-42e4-a846-8a5ef2f76ed8"
+  },
+  {
+   "column_id": "a3a147e5-71df-4ad8-81f0-e57cda69b9dc",
+   "attribute_id": "f40ec766-c8cc-4451-91b0-81870c107f8a"
+  },
+  {
+   "column_id": "04101ff9-b372-4957-bfb2-ad62eaae2ec8",
+   "attribute_id": "e59d4995-48e5-460d-b22b-02b48e054ee5"
+  },
+  {
+   "column_id": "c79c5bbd-e374-403e-bf91-3c23ed9b3d50",
+   "attribute_id": "2358ad81-86b2-4eff-a0d1-c37c995238c5"
+  },
+  {
+   "column_id": "3253a61b-2c65-4768-92dc-5590b60347aa",
+   "attribute_id": "086c2da9-2ef4-43cf-8617-d1c4c786751f"
+  },
+  {
+   "column_id": "a7f06aea-38b4-43f2-a06b-eea4c8109320",
+   "attribute_id": "d21c53d4-634d-4e07-8ce9-6420955fbdcc"
+  }
+ ],
+ "column_attribute__term": [
+  {
+   "attribute_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a",
+   "term_id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7"
+  },
+  {
+   "attribute_id": "b70eb2b3-1dc3-4d0d-9b6a-dbc66c817cf3",
+   "term_id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7"
+  },
+  {
+   "attribute_id": "66b914e7-4fd7-48be-907a-106110d20b86",
+   "term_id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7"
+  },
+  {
+   "attribute_id": "9d2c1aed-c0f6-4630-9066-8215e4fe6752",
+   "term_id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7"
+  },
+  {
+   "attribute_id": "3b4a9cb9-18c6-441a-8140-f5057520ef27",
+   "term_id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7"
+  },
+  {
+   "attribute_id": "09d1faf0-5157-45ad-b741-c50e23725a56",
+   "term_id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7"
+  },
+  {
+   "attribute_id": "a71a23c6-9049-430a-9d28-192bbc7bafd6",
+   "term_id": "13e066c9-d6da-4749-90e2-9a81b7ffdeb7"
+  },
+  {
+   "attribute_id": "7912c996-bdc9-49dd-9b23-e2d9a07604da",
+   "term_id": "3b7118ca-e385-4afa-8b8d-653138aee2bb"
+  },
+  {
+   "attribute_id": "dcab19fa-22e9-4f3e-9d9d-a973b236ac0a",
+   "term_id": "3b7118ca-e385-4afa-8b8d-653138aee2bb"
+  },
+  {
+   "attribute_id": "b5485c7e-d640-45c9-9a12-a6f34d05ad72",
+   "term_id": "3b7118ca-e385-4afa-8b8d-653138aee2bb"
+  },
+  {
+   "attribute_id": "dbfc0589-7720-4de6-b2a8-47c3cda6df4e",
+   "term_id": "3b7118ca-e385-4afa-8b8d-653138aee2bb"
+  },
+  {
+   "attribute_id": "51df0588-8deb-4e3f-b9a6-fadca6b6aaa6",
+   "term_id": "3b7118ca-e385-4afa-8b8d-653138aee2bb"
+  },
+  {
+   "attribute_id": "d88a0d24-bd70-4126-920e-49df26ef607c",
+   "term_id": "3b7118ca-e385-4afa-8b8d-653138aee2bb"
+  },
+  {
+   "attribute_id": "079ae6cf-35f7-4bcc-a521-feab1ddce471",
+   "term_id": "12569daf-b19c-4530-bae7-3cd6d5fdb56a"
+  },
+  {
+   "attribute_id": "48c478e6-d857-4148-b5a7-dd79b7c56705",
+   "term_id": "12569daf-b19c-4530-bae7-3cd6d5fdb56a"
+  },
+  {
+   "attribute_id": "5ee81805-12e1-4bd4-88a2-21463d50b41b",
+   "term_id": "12569daf-b19c-4530-bae7-3cd6d5fdb56a"
+  },
+  {
+   "attribute_id": "e7bb99c6-6228-4106-b868-b1fa2dd8530c",
+   "term_id": "12569daf-b19c-4530-bae7-3cd6d5fdb56a"
+  },
+  {
+   "attribute_id": "66970dbc-d91e-421c-9e71-8be3485f983b",
+   "term_id": "2c377ecd-82d8-470a-8785-7b55451c3ef4"
+  },
+  {
+   "attribute_id": "a6f8bb15-bbbc-4167-9437-05b2c0fe3122",
+   "term_id": "2c377ecd-82d8-470a-8785-7b55451c3ef4"
+  },
+  {
+   "attribute_id": "aa96028a-01ce-4aac-bd83-a452eba148e7",
+   "term_id": "2c377ecd-82d8-470a-8785-7b55451c3ef4"
+  },
+  {
+   "attribute_id": "347e4c90-2c36-4175-a933-08ed5cf14a31",
+   "term_id": "2c377ecd-82d8-470a-8785-7b55451c3ef4"
+  },
+  {
+   "attribute_id": "39fefa5f-c212-4036-9ced-9bb8cf142759",
+   "term_id": "2c377ecd-82d8-470a-8785-7b55451c3ef4"
+  },
+  {
+   "attribute_id": "4cda3905-5d1f-40ff-ab79-d839bceb2c8b",
+   "term_id": "2c377ecd-82d8-470a-8785-7b55451c3ef4"
+  },
+  {
+   "attribute_id": "df7758dd-9288-4298-9aad-c643068c39c3",
+   "term_id": "2c377ecd-82d8-470a-8785-7b55451c3ef4"
+  },
+  {
+   "attribute_id": "9d01ffc9-9335-47e3-b692-04b0db8352a3",
+   "term_id": "cfdea6b1-5ac6-4ad0-af63-26a0b9b876b5"
+  },
+  {
+   "attribute_id": "60c9c9cf-b213-4177-84e1-82509bbb3734",
+   "term_id": "cfdea6b1-5ac6-4ad0-af63-26a0b9b876b5"
+  },
+  {
+   "attribute_id": "3b6f0638-1ad0-4c62-a202-c5edb2879081",
+   "term_id": "cfdea6b1-5ac6-4ad0-af63-26a0b9b876b5"
+  },
+  {
+   "attribute_id": "156998af-b455-4d76-951b-3118253dd60a",
+   "term_id": "cfdea6b1-5ac6-4ad0-af63-26a0b9b876b5"
+  },
+  {
+   "attribute_id": "ec6f6ccd-f01c-45d2-89a6-e533fe355eef",
+   "term_id": "cfdea6b1-5ac6-4ad0-af63-26a0b9b876b5"
+  },
+  {
+   "attribute_id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd",
+   "term_id": "11eae925-4b4a-4549-b897-560050e81638"
+  },
+  {
+   "attribute_id": "9eae871a-e621-4036-a1dd-0a15c2764fee",
+   "term_id": "11eae925-4b4a-4549-b897-560050e81638"
+  },
+  {
+   "attribute_id": "bae36dca-272f-49a7-ac09-45df8e880d40",
+   "term_id": "11eae925-4b4a-4549-b897-560050e81638"
+  },
+  {
+   "attribute_id": "53c9f4d9-99e4-4461-be26-8133a1ddd333",
+   "term_id": "11eae925-4b4a-4549-b897-560050e81638"
+  },
+  {
+   "attribute_id": "3043a109-5181-48d4-875c-a74f302cabe2",
+   "term_id": "11eae925-4b4a-4549-b897-560050e81638"
+  },
+  {
+   "attribute_id": "0ca9784b-eb67-426f-918b-e10dfe11a122",
+   "term_id": "827d4867-92f6-4be7-bf8c-1b36d4ab4c12"
+  },
+  {
+   "attribute_id": "ce2944ea-47ac-47e5-b8c0-9270ec6d8b4f",
+   "term_id": "827d4867-92f6-4be7-bf8c-1b36d4ab4c12"
+  },
+  {
+   "attribute_id": "43e89d31-84c0-4aaf-b2ae-b1519b6b0e93",
+   "term_id": "827d4867-92f6-4be7-bf8c-1b36d4ab4c12"
+  },
+  {
+   "attribute_id": "c4f3004f-5675-4a7e-b2e8-5d6a2345c230",
+   "term_id": "827d4867-92f6-4be7-bf8c-1b36d4ab4c12"
+  },
+  {
+   "attribute_id": "e0cc222c-a7d9-4e0e-b585-950e5c40a106",
+   "term_id": "827d4867-92f6-4be7-bf8c-1b36d4ab4c12"
+  },
+  {
+   "attribute_id": "14f78916-9dc5-46b6-8627-66d1be65c829",
+   "term_id": "b172c15c-029d-490a-8e3d-0b382b7c087c"
+  },
+  {
+   "attribute_id": "df441fb7-9509-42e4-a846-8a5ef2f76ed8",
+   "term_id": "b172c15c-029d-490a-8e3d-0b382b7c087c"
+  },
+  {
+   "attribute_id": "f40ec766-c8cc-4451-91b0-81870c107f8a",
+   "term_id": "b172c15c-029d-490a-8e3d-0b382b7c087c"
+  },
+  {
+   "attribute_id": "e59d4995-48e5-460d-b22b-02b48e054ee5",
+   "term_id": "b172c15c-029d-490a-8e3d-0b382b7c087c"
+  },
+  {
+   "attribute_id": "2358ad81-86b2-4eff-a0d1-c37c995238c5",
+   "term_id": "b172c15c-029d-490a-8e3d-0b382b7c087c"
+  },
+  {
+   "attribute_id": "086c2da9-2ef4-43cf-8617-d1c4c786751f",
+   "term_id": "11eae925-4b4a-4549-b897-560050e81638"
+  },
+  {
+   "attribute_id": "d21c53d4-634d-4e07-8ce9-6420955fbdcc",
+   "term_id": "b172c15c-029d-490a-8e3d-0b382b7c087c"
+  }
+ ],
+ "column__semantic_fk": [
+  {
+   "column_id": "58e20da8-1d21-44dd-8dc3-5655561a0ad6",
+   "attribute_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "917a0cf0-f15c-45ab-b465-33c9ac598691",
+   "attribute_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "158fe2b3-48a0-4a3b-90f7-c5d670de459b",
+   "attribute_id": "7912c996-bdc9-49dd-9b23-e2d9a07604da",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "aeecb4cf-4a92-4c8d-9c54-b4efa9b5c231",
+   "attribute_id": "14f78916-9dc5-46b6-8627-66d1be65c829",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "9c7f2df9-abb5-4009-8de1-1f503276250d",
+   "attribute_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "874766c5-3a25-4e96-96c5-9e88772ee386",
+   "attribute_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "2241a8fa-f44f-44ee-bf71-1ffe80b6ea45",
+   "attribute_id": "9d01ffc9-9335-47e3-b692-04b0db8352a3",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "7f0d2053-f75c-4221-84f5-3063b75cef4e",
+   "attribute_id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "3cbda08e-7cb3-4eab-bfb8-1a5121a96ff0",
+   "attribute_id": "66970dbc-d91e-421c-9e71-8be3485f983b",
+   "use_in_join_paths": true
+  },
+  {
+   "column_id": "0572511a-6719-4742-b474-bcc1dd29e4f6",
+   "attribute_id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd",
+   "use_in_join_paths": true
+  }
+ ],
+ "sql_attribute": [],
+ "sql_attribute__term": [],
+ "custom_analysis": [],
+ "semantic_compilation_history": [],
+ "join_path_edge": [
+  {
+   "src_kind": "column",
+   "src_id": "6e6ba8fe-b4bb-4548-8844-34702748e6bc",
+   "dst_kind": "table",
+   "dst_id": "3b79fcf5-8778-4464-a16c-8e70e466009c"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "d8ec1249-4c5f-4d26-9bf8-fdd85c90dd7a",
+   "dst_kind": "table",
+   "dst_id": "3b79fcf5-8778-4464-a16c-8e70e466009c"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "a25c76aa-90bb-4626-95e9-fefbd24d95e4",
+   "dst_kind": "table",
+   "dst_id": "3b79fcf5-8778-4464-a16c-8e70e466009c"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "7f0d2053-f75c-4221-84f5-3063b75cef4e",
+   "dst_kind": "table",
+   "dst_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "3cbda08e-7cb3-4eab-bfb8-1a5121a96ff0",
+   "dst_kind": "table",
+   "dst_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "efca2804-4385-41c2-94e4-c9cd58caa5b8",
+   "dst_kind": "table",
+   "dst_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "ab4aacdf-3368-45fe-af8b-3661d198e393",
+   "dst_kind": "table",
+   "dst_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "ac89daa7-029a-4086-924d-db7dded0f5cc",
+   "dst_kind": "table",
+   "dst_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "874766c5-3a25-4e96-96c5-9e88772ee386",
+   "dst_kind": "table",
+   "dst_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "2241a8fa-f44f-44ee-bf71-1ffe80b6ea45",
+   "dst_kind": "table",
+   "dst_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "15b5a623-c1a8-48ff-b072-1d4388102772",
+   "dst_kind": "table",
+   "dst_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "b997fa40-d333-4f5c-b72d-9f25ece432c4",
+   "dst_kind": "table",
+   "dst_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c9c0eb04-6584-4e7e-a5d0-2a17248448dd",
+   "dst_kind": "table",
+   "dst_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "e576611a-426c-46d7-b124-0ef2daf4d80b",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "86f71ab2-4b35-47ba-902b-a9e4863b9939",
+   "dst_kind": "table",
+   "dst_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "58e20da8-1d21-44dd-8dc3-5655561a0ad6",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c27fb07a-5b2d-4948-94b4-60788edd798f",
+   "dst_kind": "table",
+   "dst_id": "e601ac84-062b-4ae5-83d9-f250414d1f38"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "52c91074-4f86-441e-a27b-925a5e74fdee",
+   "dst_kind": "table",
+   "dst_id": "e601ac84-062b-4ae5-83d9-f250414d1f38"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "fa57dbd8-357e-47cb-889c-75adafcd1e84",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "dda5aca2-bca9-4979-9b48-ee5946b2632c",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "9c7f2df9-abb5-4009-8de1-1f503276250d",
+   "dst_kind": "table",
+   "dst_id": "3b79fcf5-8778-4464-a16c-8e70e466009c"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "8c871dae-4b4c-4ef9-b88f-8056d8ff8579",
+   "dst_kind": "table",
+   "dst_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "e0b4ad34-a730-4368-a8be-77fe7f8eeef4",
+   "dst_kind": "table",
+   "dst_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "0572511a-6719-4742-b474-bcc1dd29e4f6",
+   "dst_kind": "table",
+   "dst_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "444fdda0-cf20-4584-a8a7-0a7cfc97d5ff",
+   "dst_kind": "table",
+   "dst_id": "729ddd22-d077-4415-a183-f7109f0e5f90"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "43229765-d0b9-4085-9ef2-e1c2f04545eb",
+   "dst_kind": "table",
+   "dst_id": "729ddd22-d077-4415-a183-f7109f0e5f90"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "13f14212-1e0b-4542-8111-7d3a40d9ed8b",
+   "dst_kind": "table",
+   "dst_id": "729ddd22-d077-4415-a183-f7109f0e5f90"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "410bc7be-2e15-4f79-85eb-dc098bb391db",
+   "dst_kind": "table",
+   "dst_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "a512945e-3a1c-461f-8269-5f57cc4f509c",
+   "dst_kind": "table",
+   "dst_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "917a0cf0-f15c-45ab-b465-33c9ac598691",
+   "dst_kind": "table",
+   "dst_id": "e601ac84-062b-4ae5-83d9-f250414d1f38"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "12be4c0c-b00b-4a19-9f8c-5038e19f02ba",
+   "dst_kind": "table",
+   "dst_id": "e601ac84-062b-4ae5-83d9-f250414d1f38"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "0f3853ab-2825-4440-8b62-f089729be043",
+   "dst_kind": "table",
+   "dst_id": "e601ac84-062b-4ae5-83d9-f250414d1f38"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "77ee2f20-0b99-4266-a8fb-7a8cea528093",
+   "dst_kind": "table",
+   "dst_id": "e601ac84-062b-4ae5-83d9-f250414d1f38"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "28cd9840-2b56-4495-b489-23b2445fa89a",
+   "dst_kind": "table",
+   "dst_id": "e601ac84-062b-4ae5-83d9-f250414d1f38"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "a3a147e5-71df-4ad8-81f0-e57cda69b9dc",
+   "dst_kind": "table",
+   "dst_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "04101ff9-b372-4957-bfb2-ad62eaae2ec8",
+   "dst_kind": "table",
+   "dst_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c79c5bbd-e374-403e-bf91-3c23ed9b3d50",
+   "dst_kind": "table",
+   "dst_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "8ab0e137-8d01-4c08-bb04-5a6dc04ae3ab",
+   "dst_kind": "table",
+   "dst_id": "3b79fcf5-8778-4464-a16c-8e70e466009c"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "efbe4e42-54d6-474d-940a-b832747f0931",
+   "dst_kind": "table",
+   "dst_id": "3b79fcf5-8778-4464-a16c-8e70e466009c"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c035527f-5f9f-44a0-bc2e-ca194ae4ab20",
+   "dst_kind": "table",
+   "dst_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "3253a61b-2c65-4768-92dc-5590b60347aa",
+   "dst_kind": "table",
+   "dst_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "a7f06aea-38b4-43f2-a06b-eea4c8109320",
+   "dst_kind": "table",
+   "dst_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "6f9aafcb-a6e6-4056-bff8-c6ab53db864b",
+   "dst_kind": "table",
+   "dst_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "2eba18f4-2248-41ba-8ea2-89a6131d9925",
+   "dst_kind": "table",
+   "dst_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "158fe2b3-48a0-4a3b-90f7-c5d670de459b",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "aeecb4cf-4a92-4c8d-9c54-b4efa9b5c231",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "0bd96071-610c-4a3a-925c-2477a30d864b",
+   "dst_kind": "table",
+   "dst_id": "e601ac84-062b-4ae5-83d9-f250414d1f38"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "f167a31e-6645-44d6-91fb-ac2ba9dab11f",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "882db424-0a6b-461f-ba72-095a42d99ec5",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "1a0851ed-5844-440c-a879-7ec3ae0827f9",
+   "dst_kind": "table",
+   "dst_id": "560411c1-ca17-4e93-8c88-03bb04996974"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "62f3bf67-eabf-4579-aded-ad05e75abf07",
+   "dst_kind": "table",
+   "dst_id": "729ddd22-d077-4415-a183-f7109f0e5f90"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "008eb82a-92eb-4dbb-9168-ca6cf6b073cc",
+   "dst_kind": "table",
+   "dst_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "4aa3a8cd-440c-4d69-a64b-1ad410f6f28d",
+   "dst_kind": "table",
+   "dst_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c0647fb7-cff2-4395-aec2-776910eeb330",
+   "dst_kind": "table",
+   "dst_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "517c388f-65a1-460f-8c9e-bc3275fbd1fb",
+   "dst_kind": "table",
+   "dst_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "1bebc66a-8d06-40d7-9c34-37bf3409b4da",
+   "dst_kind": "table",
+   "dst_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "dst_kind": "column",
+   "dst_id": "6e6ba8fe-b4bb-4548-8844-34702748e6bc"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "dst_kind": "column",
+   "dst_id": "d8ec1249-4c5f-4d26-9bf8-fdd85c90dd7a"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "dst_kind": "column",
+   "dst_id": "a25c76aa-90bb-4626-95e9-fefbd24d95e4"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "dst_kind": "column",
+   "dst_id": "7f0d2053-f75c-4221-84f5-3063b75cef4e"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "dst_kind": "column",
+   "dst_id": "3cbda08e-7cb3-4eab-bfb8-1a5121a96ff0"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "dst_kind": "column",
+   "dst_id": "efca2804-4385-41c2-94e4-c9cd58caa5b8"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "dst_kind": "column",
+   "dst_id": "ab4aacdf-3368-45fe-af8b-3661d198e393"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "dst_kind": "column",
+   "dst_id": "ac89daa7-029a-4086-924d-db7dded0f5cc"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "dst_kind": "column",
+   "dst_id": "874766c5-3a25-4e96-96c5-9e88772ee386"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "dst_kind": "column",
+   "dst_id": "2241a8fa-f44f-44ee-bf71-1ffe80b6ea45"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "dst_kind": "column",
+   "dst_id": "15b5a623-c1a8-48ff-b072-1d4388102772"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "dst_kind": "column",
+   "dst_id": "b997fa40-d333-4f5c-b72d-9f25ece432c4"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "dst_kind": "column",
+   "dst_id": "c9c0eb04-6584-4e7e-a5d0-2a17248448dd"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "e576611a-426c-46d7-b124-0ef2daf4d80b"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "dst_kind": "column",
+   "dst_id": "86f71ab2-4b35-47ba-902b-a9e4863b9939"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "58e20da8-1d21-44dd-8dc3-5655561a0ad6"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "dst_kind": "column",
+   "dst_id": "c27fb07a-5b2d-4948-94b4-60788edd798f"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "dst_kind": "column",
+   "dst_id": "52c91074-4f86-441e-a27b-925a5e74fdee"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "fa57dbd8-357e-47cb-889c-75adafcd1e84"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "dda5aca2-bca9-4979-9b48-ee5946b2632c"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "dst_kind": "column",
+   "dst_id": "9c7f2df9-abb5-4009-8de1-1f503276250d"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "dst_kind": "column",
+   "dst_id": "8c871dae-4b4c-4ef9-b88f-8056d8ff8579"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "dst_kind": "column",
+   "dst_id": "e0b4ad34-a730-4368-a8be-77fe7f8eeef4"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "dst_kind": "column",
+   "dst_id": "0572511a-6719-4742-b474-bcc1dd29e4f6"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "dst_kind": "column",
+   "dst_id": "444fdda0-cf20-4584-a8a7-0a7cfc97d5ff"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "dst_kind": "column",
+   "dst_id": "43229765-d0b9-4085-9ef2-e1c2f04545eb"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "dst_kind": "column",
+   "dst_id": "13f14212-1e0b-4542-8111-7d3a40d9ed8b"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "9eed2cf3-e826-424d-a0fa-e825065e67a5",
+   "dst_kind": "column",
+   "dst_id": "410bc7be-2e15-4f79-85eb-dc098bb391db"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "dst_kind": "column",
+   "dst_id": "a512945e-3a1c-461f-8269-5f57cc4f509c"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "dst_kind": "column",
+   "dst_id": "917a0cf0-f15c-45ab-b465-33c9ac598691"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "dst_kind": "column",
+   "dst_id": "12be4c0c-b00b-4a19-9f8c-5038e19f02ba"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "dst_kind": "column",
+   "dst_id": "0f3853ab-2825-4440-8b62-f089729be043"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "dst_kind": "column",
+   "dst_id": "77ee2f20-0b99-4266-a8fb-7a8cea528093"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "dst_kind": "column",
+   "dst_id": "28cd9840-2b56-4495-b489-23b2445fa89a"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "dst_kind": "column",
+   "dst_id": "a3a147e5-71df-4ad8-81f0-e57cda69b9dc"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "dst_kind": "column",
+   "dst_id": "04101ff9-b372-4957-bfb2-ad62eaae2ec8"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "dst_kind": "column",
+   "dst_id": "c79c5bbd-e374-403e-bf91-3c23ed9b3d50"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "dst_kind": "column",
+   "dst_id": "8ab0e137-8d01-4c08-bb04-5a6dc04ae3ab"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "3b79fcf5-8778-4464-a16c-8e70e466009c",
+   "dst_kind": "column",
+   "dst_id": "efbe4e42-54d6-474d-940a-b832747f0931"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "dst_kind": "column",
+   "dst_id": "c035527f-5f9f-44a0-bc2e-ca194ae4ab20"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "dst_kind": "column",
+   "dst_id": "3253a61b-2c65-4768-92dc-5590b60347aa"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "5b8a9e4c-8cf6-4a57-86e3-934f4b715ea0",
+   "dst_kind": "column",
+   "dst_id": "a7f06aea-38b4-43f2-a06b-eea4c8109320"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "dst_kind": "column",
+   "dst_id": "6f9aafcb-a6e6-4056-bff8-c6ab53db864b"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "015f3dd6-a12a-49eb-98a2-4b9dbe44bfd0",
+   "dst_kind": "column",
+   "dst_id": "2eba18f4-2248-41ba-8ea2-89a6131d9925"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "158fe2b3-48a0-4a3b-90f7-c5d670de459b"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "aeecb4cf-4a92-4c8d-9c54-b4efa9b5c231"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "e601ac84-062b-4ae5-83d9-f250414d1f38",
+   "dst_kind": "column",
+   "dst_id": "0bd96071-610c-4a3a-925c-2477a30d864b"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "f167a31e-6645-44d6-91fb-ac2ba9dab11f"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "882db424-0a6b-461f-ba72-095a42d99ec5"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "560411c1-ca17-4e93-8c88-03bb04996974",
+   "dst_kind": "column",
+   "dst_id": "1a0851ed-5844-440c-a879-7ec3ae0827f9"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "729ddd22-d077-4415-a183-f7109f0e5f90",
+   "dst_kind": "column",
+   "dst_id": "62f3bf67-eabf-4579-aded-ad05e75abf07"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "dst_kind": "column",
+   "dst_id": "008eb82a-92eb-4dbb-9168-ca6cf6b073cc"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "dst_kind": "column",
+   "dst_id": "4aa3a8cd-440c-4d69-a64b-1ad410f6f28d"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "dst_kind": "column",
+   "dst_id": "c0647fb7-cff2-4395-aec2-776910eeb330"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "dst_kind": "column",
+   "dst_id": "517c388f-65a1-460f-8c9e-bc3275fbd1fb"
+  },
+  {
+   "src_kind": "table",
+   "src_id": "7f698421-9c97-49d8-a2ab-a31dce6044e1",
+   "dst_kind": "column",
+   "dst_id": "1bebc66a-8d06-40d7-9c34-37bf3409b4da"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c27fb07a-5b2d-4948-94b4-60788edd798f",
+   "dst_kind": "column_attribute",
+   "dst_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "0bd96071-610c-4a3a-925c-2477a30d864b",
+   "dst_kind": "column_attribute",
+   "dst_id": "b70eb2b3-1dc3-4d0d-9b6a-dbc66c817cf3"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "0f3853ab-2825-4440-8b62-f089729be043",
+   "dst_kind": "column_attribute",
+   "dst_id": "66b914e7-4fd7-48be-907a-106110d20b86"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "77ee2f20-0b99-4266-a8fb-7a8cea528093",
+   "dst_kind": "column_attribute",
+   "dst_id": "9d2c1aed-c0f6-4630-9066-8215e4fe6752"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "52c91074-4f86-441e-a27b-925a5e74fdee",
+   "dst_kind": "column_attribute",
+   "dst_id": "3b4a9cb9-18c6-441a-8140-f5057520ef27"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "12be4c0c-b00b-4a19-9f8c-5038e19f02ba",
+   "dst_kind": "column_attribute",
+   "dst_id": "09d1faf0-5157-45ad-b741-c50e23725a56"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "28cd9840-2b56-4495-b489-23b2445fa89a",
+   "dst_kind": "column_attribute",
+   "dst_id": "a71a23c6-9049-430a-9d28-192bbc7bafd6"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "e576611a-426c-46d7-b124-0ef2daf4d80b",
+   "dst_kind": "column_attribute",
+   "dst_id": "7912c996-bdc9-49dd-9b23-e2d9a07604da"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "1a0851ed-5844-440c-a879-7ec3ae0827f9",
+   "dst_kind": "column_attribute",
+   "dst_id": "dcab19fa-22e9-4f3e-9d9d-a973b236ac0a"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "fa57dbd8-357e-47cb-889c-75adafcd1e84",
+   "dst_kind": "column_attribute",
+   "dst_id": "b5485c7e-d640-45c9-9a12-a6f34d05ad72"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "dda5aca2-bca9-4979-9b48-ee5946b2632c",
+   "dst_kind": "column_attribute",
+   "dst_id": "dbfc0589-7720-4de6-b2a8-47c3cda6df4e"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "f167a31e-6645-44d6-91fb-ac2ba9dab11f",
+   "dst_kind": "column_attribute",
+   "dst_id": "51df0588-8deb-4e3f-b9a6-fadca6b6aaa6"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "882db424-0a6b-461f-ba72-095a42d99ec5",
+   "dst_kind": "column_attribute",
+   "dst_id": "d88a0d24-bd70-4126-920e-49df26ef607c"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "13f14212-1e0b-4542-8111-7d3a40d9ed8b",
+   "dst_kind": "column_attribute",
+   "dst_id": "079ae6cf-35f7-4bcc-a521-feab1ddce471"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "43229765-d0b9-4085-9ef2-e1c2f04545eb",
+   "dst_kind": "column_attribute",
+   "dst_id": "48c478e6-d857-4148-b5a7-dd79b7c56705"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "62f3bf67-eabf-4579-aded-ad05e75abf07",
+   "dst_kind": "column_attribute",
+   "dst_id": "5ee81805-12e1-4bd4-88a2-21463d50b41b"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "444fdda0-cf20-4584-a8a7-0a7cfc97d5ff",
+   "dst_kind": "column_attribute",
+   "dst_id": "e7bb99c6-6228-4106-b868-b1fa2dd8530c"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "86f71ab2-4b35-47ba-902b-a9e4863b9939",
+   "dst_kind": "column_attribute",
+   "dst_id": "66970dbc-d91e-421c-9e71-8be3485f983b"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "008eb82a-92eb-4dbb-9168-ca6cf6b073cc",
+   "dst_kind": "column_attribute",
+   "dst_id": "a6f8bb15-bbbc-4167-9437-05b2c0fe3122"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "4aa3a8cd-440c-4d69-a64b-1ad410f6f28d",
+   "dst_kind": "column_attribute",
+   "dst_id": "aa96028a-01ce-4aac-bd83-a452eba148e7"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c0647fb7-cff2-4395-aec2-776910eeb330",
+   "dst_kind": "column_attribute",
+   "dst_id": "347e4c90-2c36-4175-a933-08ed5cf14a31"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "517c388f-65a1-460f-8c9e-bc3275fbd1fb",
+   "dst_kind": "column_attribute",
+   "dst_id": "39fefa5f-c212-4036-9ced-9bb8cf142759"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c035527f-5f9f-44a0-bc2e-ca194ae4ab20",
+   "dst_kind": "column_attribute",
+   "dst_id": "4cda3905-5d1f-40ff-ab79-d839bceb2c8b"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "1bebc66a-8d06-40d7-9c34-37bf3409b4da",
+   "dst_kind": "column_attribute",
+   "dst_id": "df7758dd-9288-4298-9aad-c643068c39c3"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "d8ec1249-4c5f-4d26-9bf8-fdd85c90dd7a",
+   "dst_kind": "column_attribute",
+   "dst_id": "9d01ffc9-9335-47e3-b692-04b0db8352a3"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "6e6ba8fe-b4bb-4548-8844-34702748e6bc",
+   "dst_kind": "column_attribute",
+   "dst_id": "60c9c9cf-b213-4177-84e1-82509bbb3734"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "a25c76aa-90bb-4626-95e9-fefbd24d95e4",
+   "dst_kind": "column_attribute",
+   "dst_id": "3b6f0638-1ad0-4c62-a202-c5edb2879081"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "8ab0e137-8d01-4c08-bb04-5a6dc04ae3ab",
+   "dst_kind": "column_attribute",
+   "dst_id": "156998af-b455-4d76-951b-3118253dd60a"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "efbe4e42-54d6-474d-940a-b832747f0931",
+   "dst_kind": "column_attribute",
+   "dst_id": "ec6f6ccd-f01c-45d2-89a6-e533fe355eef"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c9c0eb04-6584-4e7e-a5d0-2a17248448dd",
+   "dst_kind": "column_attribute",
+   "dst_id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "15b5a623-c1a8-48ff-b072-1d4388102772",
+   "dst_kind": "column_attribute",
+   "dst_id": "9eae871a-e621-4036-a1dd-0a15c2764fee"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "b997fa40-d333-4f5c-b72d-9f25ece432c4",
+   "dst_kind": "column_attribute",
+   "dst_id": "bae36dca-272f-49a7-ac09-45df8e880d40"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "6f9aafcb-a6e6-4056-bff8-c6ab53db864b",
+   "dst_kind": "column_attribute",
+   "dst_id": "53c9f4d9-99e4-4461-be26-8133a1ddd333"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "2eba18f4-2248-41ba-8ea2-89a6131d9925",
+   "dst_kind": "column_attribute",
+   "dst_id": "3043a109-5181-48d4-875c-a74f302cabe2"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "efca2804-4385-41c2-94e4-c9cd58caa5b8",
+   "dst_kind": "column_attribute",
+   "dst_id": "0ca9784b-eb67-426f-918b-e10dfe11a122"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "ab4aacdf-3368-45fe-af8b-3661d198e393",
+   "dst_kind": "column_attribute",
+   "dst_id": "ce2944ea-47ac-47e5-b8c0-9270ec6d8b4f"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "410bc7be-2e15-4f79-85eb-dc098bb391db",
+   "dst_kind": "column_attribute",
+   "dst_id": "43e89d31-84c0-4aaf-b2ae-b1519b6b0e93"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "8c871dae-4b4c-4ef9-b88f-8056d8ff8579",
+   "dst_kind": "column_attribute",
+   "dst_id": "c4f3004f-5675-4a7e-b2e8-5d6a2345c230"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "e0b4ad34-a730-4368-a8be-77fe7f8eeef4",
+   "dst_kind": "column_attribute",
+   "dst_id": "e0cc222c-a7d9-4e0e-b585-950e5c40a106"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "ac89daa7-029a-4086-924d-db7dded0f5cc",
+   "dst_kind": "column_attribute",
+   "dst_id": "14f78916-9dc5-46b6-8627-66d1be65c829"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "a512945e-3a1c-461f-8269-5f57cc4f509c",
+   "dst_kind": "column_attribute",
+   "dst_id": "df441fb7-9509-42e4-a846-8a5ef2f76ed8"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "a3a147e5-71df-4ad8-81f0-e57cda69b9dc",
+   "dst_kind": "column_attribute",
+   "dst_id": "f40ec766-c8cc-4451-91b0-81870c107f8a"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "04101ff9-b372-4957-bfb2-ad62eaae2ec8",
+   "dst_kind": "column_attribute",
+   "dst_id": "e59d4995-48e5-460d-b22b-02b48e054ee5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "c79c5bbd-e374-403e-bf91-3c23ed9b3d50",
+   "dst_kind": "column_attribute",
+   "dst_id": "2358ad81-86b2-4eff-a0d1-c37c995238c5"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "3253a61b-2c65-4768-92dc-5590b60347aa",
+   "dst_kind": "column_attribute",
+   "dst_id": "086c2da9-2ef4-43cf-8617-d1c4c786751f"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "a7f06aea-38b4-43f2-a06b-eea4c8109320",
+   "dst_kind": "column_attribute",
+   "dst_id": "d21c53d4-634d-4e07-8ce9-6420955fbdcc"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a",
+   "dst_kind": "column",
+   "dst_id": "c27fb07a-5b2d-4948-94b4-60788edd798f"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "b70eb2b3-1dc3-4d0d-9b6a-dbc66c817cf3",
+   "dst_kind": "column",
+   "dst_id": "0bd96071-610c-4a3a-925c-2477a30d864b"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "66b914e7-4fd7-48be-907a-106110d20b86",
+   "dst_kind": "column",
+   "dst_id": "0f3853ab-2825-4440-8b62-f089729be043"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "9d2c1aed-c0f6-4630-9066-8215e4fe6752",
+   "dst_kind": "column",
+   "dst_id": "77ee2f20-0b99-4266-a8fb-7a8cea528093"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "3b4a9cb9-18c6-441a-8140-f5057520ef27",
+   "dst_kind": "column",
+   "dst_id": "52c91074-4f86-441e-a27b-925a5e74fdee"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "09d1faf0-5157-45ad-b741-c50e23725a56",
+   "dst_kind": "column",
+   "dst_id": "12be4c0c-b00b-4a19-9f8c-5038e19f02ba"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "a71a23c6-9049-430a-9d28-192bbc7bafd6",
+   "dst_kind": "column",
+   "dst_id": "28cd9840-2b56-4495-b489-23b2445fa89a"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "7912c996-bdc9-49dd-9b23-e2d9a07604da",
+   "dst_kind": "column",
+   "dst_id": "e576611a-426c-46d7-b124-0ef2daf4d80b"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "dcab19fa-22e9-4f3e-9d9d-a973b236ac0a",
+   "dst_kind": "column",
+   "dst_id": "1a0851ed-5844-440c-a879-7ec3ae0827f9"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "b5485c7e-d640-45c9-9a12-a6f34d05ad72",
+   "dst_kind": "column",
+   "dst_id": "fa57dbd8-357e-47cb-889c-75adafcd1e84"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "dbfc0589-7720-4de6-b2a8-47c3cda6df4e",
+   "dst_kind": "column",
+   "dst_id": "dda5aca2-bca9-4979-9b48-ee5946b2632c"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "51df0588-8deb-4e3f-b9a6-fadca6b6aaa6",
+   "dst_kind": "column",
+   "dst_id": "f167a31e-6645-44d6-91fb-ac2ba9dab11f"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "d88a0d24-bd70-4126-920e-49df26ef607c",
+   "dst_kind": "column",
+   "dst_id": "882db424-0a6b-461f-ba72-095a42d99ec5"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "079ae6cf-35f7-4bcc-a521-feab1ddce471",
+   "dst_kind": "column",
+   "dst_id": "13f14212-1e0b-4542-8111-7d3a40d9ed8b"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "48c478e6-d857-4148-b5a7-dd79b7c56705",
+   "dst_kind": "column",
+   "dst_id": "43229765-d0b9-4085-9ef2-e1c2f04545eb"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "5ee81805-12e1-4bd4-88a2-21463d50b41b",
+   "dst_kind": "column",
+   "dst_id": "62f3bf67-eabf-4579-aded-ad05e75abf07"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "e7bb99c6-6228-4106-b868-b1fa2dd8530c",
+   "dst_kind": "column",
+   "dst_id": "444fdda0-cf20-4584-a8a7-0a7cfc97d5ff"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "66970dbc-d91e-421c-9e71-8be3485f983b",
+   "dst_kind": "column",
+   "dst_id": "86f71ab2-4b35-47ba-902b-a9e4863b9939"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "a6f8bb15-bbbc-4167-9437-05b2c0fe3122",
+   "dst_kind": "column",
+   "dst_id": "008eb82a-92eb-4dbb-9168-ca6cf6b073cc"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "aa96028a-01ce-4aac-bd83-a452eba148e7",
+   "dst_kind": "column",
+   "dst_id": "4aa3a8cd-440c-4d69-a64b-1ad410f6f28d"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "347e4c90-2c36-4175-a933-08ed5cf14a31",
+   "dst_kind": "column",
+   "dst_id": "c0647fb7-cff2-4395-aec2-776910eeb330"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "39fefa5f-c212-4036-9ced-9bb8cf142759",
+   "dst_kind": "column",
+   "dst_id": "517c388f-65a1-460f-8c9e-bc3275fbd1fb"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "4cda3905-5d1f-40ff-ab79-d839bceb2c8b",
+   "dst_kind": "column",
+   "dst_id": "c035527f-5f9f-44a0-bc2e-ca194ae4ab20"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "df7758dd-9288-4298-9aad-c643068c39c3",
+   "dst_kind": "column",
+   "dst_id": "1bebc66a-8d06-40d7-9c34-37bf3409b4da"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "9d01ffc9-9335-47e3-b692-04b0db8352a3",
+   "dst_kind": "column",
+   "dst_id": "d8ec1249-4c5f-4d26-9bf8-fdd85c90dd7a"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "60c9c9cf-b213-4177-84e1-82509bbb3734",
+   "dst_kind": "column",
+   "dst_id": "6e6ba8fe-b4bb-4548-8844-34702748e6bc"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "3b6f0638-1ad0-4c62-a202-c5edb2879081",
+   "dst_kind": "column",
+   "dst_id": "a25c76aa-90bb-4626-95e9-fefbd24d95e4"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "156998af-b455-4d76-951b-3118253dd60a",
+   "dst_kind": "column",
+   "dst_id": "8ab0e137-8d01-4c08-bb04-5a6dc04ae3ab"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "ec6f6ccd-f01c-45d2-89a6-e533fe355eef",
+   "dst_kind": "column",
+   "dst_id": "efbe4e42-54d6-474d-940a-b832747f0931"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd",
+   "dst_kind": "column",
+   "dst_id": "c9c0eb04-6584-4e7e-a5d0-2a17248448dd"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "9eae871a-e621-4036-a1dd-0a15c2764fee",
+   "dst_kind": "column",
+   "dst_id": "15b5a623-c1a8-48ff-b072-1d4388102772"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "bae36dca-272f-49a7-ac09-45df8e880d40",
+   "dst_kind": "column",
+   "dst_id": "b997fa40-d333-4f5c-b72d-9f25ece432c4"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "53c9f4d9-99e4-4461-be26-8133a1ddd333",
+   "dst_kind": "column",
+   "dst_id": "6f9aafcb-a6e6-4056-bff8-c6ab53db864b"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "3043a109-5181-48d4-875c-a74f302cabe2",
+   "dst_kind": "column",
+   "dst_id": "2eba18f4-2248-41ba-8ea2-89a6131d9925"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "0ca9784b-eb67-426f-918b-e10dfe11a122",
+   "dst_kind": "column",
+   "dst_id": "efca2804-4385-41c2-94e4-c9cd58caa5b8"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "ce2944ea-47ac-47e5-b8c0-9270ec6d8b4f",
+   "dst_kind": "column",
+   "dst_id": "ab4aacdf-3368-45fe-af8b-3661d198e393"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "43e89d31-84c0-4aaf-b2ae-b1519b6b0e93",
+   "dst_kind": "column",
+   "dst_id": "410bc7be-2e15-4f79-85eb-dc098bb391db"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "c4f3004f-5675-4a7e-b2e8-5d6a2345c230",
+   "dst_kind": "column",
+   "dst_id": "8c871dae-4b4c-4ef9-b88f-8056d8ff8579"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "e0cc222c-a7d9-4e0e-b585-950e5c40a106",
+   "dst_kind": "column",
+   "dst_id": "e0b4ad34-a730-4368-a8be-77fe7f8eeef4"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "14f78916-9dc5-46b6-8627-66d1be65c829",
+   "dst_kind": "column",
+   "dst_id": "ac89daa7-029a-4086-924d-db7dded0f5cc"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "df441fb7-9509-42e4-a846-8a5ef2f76ed8",
+   "dst_kind": "column",
+   "dst_id": "a512945e-3a1c-461f-8269-5f57cc4f509c"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "f40ec766-c8cc-4451-91b0-81870c107f8a",
+   "dst_kind": "column",
+   "dst_id": "a3a147e5-71df-4ad8-81f0-e57cda69b9dc"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "e59d4995-48e5-460d-b22b-02b48e054ee5",
+   "dst_kind": "column",
+   "dst_id": "04101ff9-b372-4957-bfb2-ad62eaae2ec8"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "2358ad81-86b2-4eff-a0d1-c37c995238c5",
+   "dst_kind": "column",
+   "dst_id": "c79c5bbd-e374-403e-bf91-3c23ed9b3d50"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "086c2da9-2ef4-43cf-8617-d1c4c786751f",
+   "dst_kind": "column",
+   "dst_id": "3253a61b-2c65-4768-92dc-5590b60347aa"
+  },
+  {
+   "src_kind": "column_attribute",
+   "src_id": "d21c53d4-634d-4e07-8ce9-6420955fbdcc",
+   "dst_kind": "column",
+   "dst_id": "a7f06aea-38b4-43f2-a06b-eea4c8109320"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "58e20da8-1d21-44dd-8dc3-5655561a0ad6",
+   "dst_kind": "column_attribute",
+   "dst_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "917a0cf0-f15c-45ab-b465-33c9ac598691",
+   "dst_kind": "column_attribute",
+   "dst_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "158fe2b3-48a0-4a3b-90f7-c5d670de459b",
+   "dst_kind": "column_attribute",
+   "dst_id": "7912c996-bdc9-49dd-9b23-e2d9a07604da"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "aeecb4cf-4a92-4c8d-9c54-b4efa9b5c231",
+   "dst_kind": "column_attribute",
+   "dst_id": "14f78916-9dc5-46b6-8627-66d1be65c829"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "9c7f2df9-abb5-4009-8de1-1f503276250d",
+   "dst_kind": "column_attribute",
+   "dst_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "874766c5-3a25-4e96-96c5-9e88772ee386",
+   "dst_kind": "column_attribute",
+   "dst_id": "38a05f9c-1ac1-4193-9b00-79ee00837d8a"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "2241a8fa-f44f-44ee-bf71-1ffe80b6ea45",
+   "dst_kind": "column_attribute",
+   "dst_id": "9d01ffc9-9335-47e3-b692-04b0db8352a3"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "7f0d2053-f75c-4221-84f5-3063b75cef4e",
+   "dst_kind": "column_attribute",
+   "dst_id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "3cbda08e-7cb3-4eab-bfb8-1a5121a96ff0",
+   "dst_kind": "column_attribute",
+   "dst_id": "66970dbc-d91e-421c-9e71-8be3485f983b"
+  },
+  {
+   "src_kind": "column",
+   "src_id": "0572511a-6719-4742-b474-bcc1dd29e4f6",
+   "dst_kind": "column_attribute",
+   "dst_id": "bfeebd20-9157-4c03-be20-6f7f9101c0fd"
+  }
+ ]
+}

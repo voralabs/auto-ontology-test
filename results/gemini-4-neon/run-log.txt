@@ -1,0 +1,73 @@
+== run=gemini-4-neon model=google/gemini-4-neon cap=$2.5 dry=false 2026-12-09T05:34:00Z
+{"id":"google/gemini-4-neon","prompt":"0.000003","completion":"0.000015","ctx":1048576,"params":["include_reasoning","max_tokens","reasoning","reasoning_effort","response_format","seed","stop","structured_outputs","temperature","tool_choice","tools","top_p"]}
+{'acct': 1771, 'loc': 4794, 'itm': 900, 'oh': 40529, 'ol': 132056, 'shp': 42578, 'ar': 44418, 'cd': 25}
+NOTICE:  database "erp" does not exist, skipping
+loaded: 40529 orders
+== build
+2026-12-09 05:34:26,797 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.schemas
+2026-12-09 05:34:26,798 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.tables
+2026-12-09 05:34:26,798 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.types
+2026-12-09 05:34:26,798 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.constraints
+2026-12-09 05:34:26,798 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.defaults
+2026-12-09 05:34:26,798 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.comments
+2026-12-09 05:34:26,798 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.checkconstraint_byname
+2026-12-09 05:34:26,826 INFO auto_ontology_eval.catalog_migrations: Downloading Auto Ontology 23fdd38c5839 migrations into /tmp/auto-ontology-eval/cache/auto-ontology-migrations/23fdd38c5839318d20772fb42c96821fa341cf47
+2026-12-09 05:34:27,511 INFO alembic.runtime.migration: Context impl PostgresqlImpl.
+2026-12-09 05:34:27,511 INFO alembic.runtime.migration: Will assume transactional DDL.
+2026-12-09 05:34:27,515 INFO auto_ontology_eval.catalog_migrations: Migrating the catalog from an empty schema to 93ba8e1ed7a0 (Auto Ontology 23fdd38c5839)
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> c778a7d94c20, Create the auto_ontology schema
+INFO  [alembic.runtime.migration] Running upgrade c778a7d94c20 -> 47ffb7499dfa, Trigram index on tag.name for global search
+INFO  [alembic.runtime.migration] Running upgrade 47ffb7499dfa -> 6347ede6dac1, add pii processed to catalog columns
+INFO  [alembic.runtime.migration] Running upgrade 6347ede6dac1 -> b3aed65e49b7, add pii processed to attributes
+INFO  [alembic.runtime.migration] Running upgrade b3aed65e49b7 -> e4850fd803d6, add user groups
+INFO  [alembic.runtime.migration] Running upgrade e4850fd803d6 -> f3a91c0e5b27, add owner_id and glossary edit timestamps
+INFO  [alembic.runtime.migration] Running upgrade f3a91c0e5b27 -> 99d4d343dd0b, add semantic fk join path default
+INFO  [alembic.runtime.migration] Running upgrade 99d4d343dd0b -> 7d864cacef9c, add term families
+INFO  [alembic.runtime.migration] Running upgrade 7d864cacef9c -> 84dd4f50dbba, add catalog_column distinct_ratio
+INFO  [alembic.runtime.migration] Running upgrade 84dd4f50dbba -> caee572fa81c, add catalog_column distinct_values
+INFO  [alembic.runtime.migration] Running upgrade caee572fa81c -> a1c7e3f20b94, add the conversation table
+INFO  [alembic.runtime.migration] Running upgrade a1c7e3f20b94 -> c4f1a9d27b63, add the conversation graph tables
+INFO  [alembic.runtime.migration] Running upgrade c4f1a9d27b63 -> d2b6f4a81e05, widen conversation_node kinds with target and proposed
+INFO  [alembic.runtime.migration] Running upgrade d2b6f4a81e05 -> e7a3d5c19f42, add the request conversation_node kind
+INFO  [alembic.runtime.migration] Running upgrade caee572fa81c -> a7c3e9f1d204, add term generation status
+INFO  [alembic.runtime.migration] Running upgrade a7c3e9f1d204, e7a3d5c19f42 -> 8d94b61ac2f0, Merge term generation and conversation heads
+INFO  [alembic.runtime.migration] Running upgrade 8d94b61ac2f0 -> a7c1e93b4d28, add catalog_schema created
+INFO  [alembic.runtime.migration] Running upgrade 8d94b61ac2f0 -> 5b1e8c3d9a47, add catalog_column is_not_useful
+INFO  [alembic.runtime.migration] Running upgrade 5b1e8c3d9a47, a7c1e93b4d28 -> 93ba8e1ed7a0, merge catalog_schema_created and catalog_column_is_not_useful
+Total Added Queries: 0it [00:00, ?it/s]Total Added Queries: 0it [00:00, ?it/s]
+2026-12-09 05:38:30,812 INFO pipeline: exported {'catalog_database': 1, 'catalog_schema': 1, 'catalog_table': 8, 'catalog_column': 56, 'column__foreign_key': 0, 'column__join': 0, 'column__union': 0, 'table__join': 0, 'term': 8, 'table__term': 8, 'term_family': 0, 'term__term_family': 0, 'column_attribute': 46, 'column__has_attribute': 46, 'column_attribute__term': 46, 'column__semantic_fk': 10, 'sql_attribute': 0, 'sql_attribute__term': 0, 'custom_analysis': 0, 'semantic_compilation_history': 0, 'join_path_edge': 214}
+spent after build: 0.8812
+columns with a drafted description: 46
+ontology text: 13613 chars
+build spent $0.8812218399999996; cap left for the answers $1.6188
+names Q01 70.8s sql=False finish=length err=no_sql
+names Q02 49.6s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...ncelled_edi_orders FROM erp.
+names Q03 38.4s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ... JOIN erp.shp AS s ON s.doc 
+names Q04 71.3s sql=False finish=length err=no_sql
+names Q05 40.3s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ... 'erp.itm') AND LOWER(c.fld)
+names Q06 73.6s sql=True finish=stop err=InvalidTextRepresentation('invalid input syntax for type integer: "2025-01-01"\nLINE 1: ...N erp.ol 
+names Q07 72.7s sql=False finish=length err=no_sql
+names Q08 92.7s sql=False finish=length err=no_sql
+names Q09 67.3s sql=False finish=length err=no_sql
+names Q10 60.2s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ... avg_order_value_dollars FRO
+names Q11 73.4s sql=False finish=length err=no_sql
+names Q12 72.5s sql=False finish=length err=no_sql
+names Q13 71.8s sql=False finish=length err=no_sql
+names Q14 27.8s sql=True finish=stop err=InvalidTextRepresentation('invalid input syntax for type integer: "2025-01-01"\nLINE 1: ...JOIN erp.
+names Q15 15.3s sql=True finish=stop err=InvalidTextRepresentation('invalid input syntax for type integer: "2025-01-01"\nLINE 1: ... JOIN erp
+names Q16 62.2s sql=True finish=stop err=
+names Q17 66.4s sql=False finish=length err=no_sql
+STOP: model call failed on names Q18: http 402 b'{"error": {"message": "spend cap 1.6188 reached", "code": 402}}'
+ANSWERS STOPPED EARLY
+spent on the answers: $1.6584
+# ERP test: results
+
+| Setup | Right | Questions that only need joins | Questions that need codes, units or meaning | Cost of the answers |
+|---|---|---|---|---|
+| Table and column names only | 1 of 17 | 0 of 1 | 1 of 16 | $1.66 |
+| Names plus everything Auto Ontology generated | 0 of 0 | 0 of 0 | 0 of 0 | $0.00 |
+
+Building the ontology cost $0.88. Total $2.54.
+== done 2026-12-09T05:55:40Z

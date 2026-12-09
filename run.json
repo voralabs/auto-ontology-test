@@ -1,0 +1,1 @@
+{"run_id": "my-run", "dry_run": true, "chat_model": "google/gemini-4-neon", "answer_reasoning_effort": "low", "min_openrouter_balance": 5, "max_spend_usd": 3, "build_max_output_tokens": 16000, "answer_max_output_tokens": 8000}

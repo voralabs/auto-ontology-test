@@ -1,0 +1,98 @@
+-- Tables in this database and their columns
+erp.acct: acct_no, acct_nm, prnt_no, rgn, seg, crlim_c, opn_dt, sts
+erp.ar: ar_no, typ, shp_no, bt, adt, amt_c, due, pdt, ref_ar
+erp.cd: tbl, fld, cd, dsc
+erp.itm: itm_no, dsc, cls, uom, pk_qty, lst_prc, act_fl
+erp.loc: loc_id, acct_no, ltyp, cty, st, zip5
+erp.oh: doc, bt, st_loc, odt, chnl, sts, pro, tot_c
+erp.ol: doc, ln, itm, oq, sq, up, dpct
+erp.shp: shp_no, doc, whs, sdt, carr, wt, frt_c
+
+
+-- Everything Auto Ontology generated for these tables (drafted automatically by the model, may contain mistakes):
+
+-- Ontology draft for database erp (auto-drafted, may contain errors)
+
+TABLE erp.acct  -- term: Customer Account (Represents a customer business or organization account, including its identification, geographic region, business segment, credit limit, opening date, and current status.)
+  acct_no character varying | samples: ["C817313", "C376032", "C558059", "C205480", "C298824"] | Unique alphanumeric identifier assigned to the customer account. / Account Number: The unique alphanumeric code identifying a customer account and linking it to related accounts, locations, and billing records.
+  acct_nm character varying | samples: ["Harbor Care Center", "Sterling Packaging Co", "Riverbend Fabrication", "Silverlake Care Center", "Harbor University"] | Business or organization name associated with the account. / Account Name: The name of the company or organization that holds the customer account.
+  prnt_no character varying | samples: ["C392044", "C622720", "C125347", "C756297", "C115065"]
+  rgn character | samples: ["SE", "MW", "WE", "SC", "NE"] | Two-character code denoting the geographic region of the account. / Region Code: A two-character code specifying the geographic area assigned to the customer account.
+  seg character | samples: ["IN", "HC", "ED", "GV", "HO"] | Two-character code representing the industry or business segment of the account. / Segment Code: A two-character code classifying the customer account by its industry or business segment.
+  crlim_c bigint | samples: [500000, 25000000, 1500000, 4000000, 10000000] | Credit limit amount for the account, stored as an integer in cents. / Credit Limit: The maximum credit allowance granted to the customer account, expressed as an integer value in cents.
+  opn_dt integer | samples: [20160412, 20230812, 20231115, 20241012, 20141226] | Date the account was opened, stored as an integer in YYYYMMDD format. / Open Date: The date on which the customer account was established, formatted as an integer in YYYYMMDD format.
+  sts character | samples: ["A", "C", "H"] | Single-character code indicating the current status of the account. / Account Status: A single-character code reflecting the current state of the customer account, such as A, C, or H.
+
+TABLE erp.ar  -- term: Accounts Receivable Transaction (A financial transaction representing amounts owed by customers, including invoices, credit memos, and debit memos.)
+  ar_no integer | samples: [510001, 510003, 510004, 510006, 510007] | Unique numeric identifier for an accounts receivable transaction. / Accounts Receivable Number: Uniquely identifies a customer receivable entry by number and allows related receivable records to link back to it.
+  typ character | samples: ["IN", "CM", "DM"] | Character code indicating the accounts receivable document type, such as invoice (IN), credit memo (CM), or debit memo (DM). / Document Type: Classifies the receivable entry using a two-letter code distinguishing invoices (IN), credit memos (CM), and debit memos (DM).
+  shp_no character varying | samples: ["S7700003", "S7700004", "S7700005", "S7700007", "S7700010"]
+  bt character varying | samples: ["C531295", "C288163", "C114377", "C431951", "C401976"]
+  adt integer | samples: [20250724, 20251017, 20240826, 20251009, 20250623] | Accounts receivable transaction date stored as an integer in YYYYMMDD format. / Transaction Date: Records the calendar date on which the customer receivable entry occurred, formatted as an eight-digit YYYYMMDD integer.
+  amt_c bigint | samples: [65477, 26331, 54899, 102726, 13881] | Monetary amount of the accounts receivable transaction expressed in cents. / Transaction Amount In Cents: Captures the total financial value of the customer receivable entry, measured in cents as a whole number.
+  due integer | samples: [20250823, 20250109, 20260118, 20251009, 20251127] | Payment due date for the accounts receivable transaction stored as an integer in YYYYMMDD format. / Payment Due Date: Specifies the deadline by which customer payment is expected for the receivable entry, formatted as a YYYYMMDD integer.
+  pdt integer | samples: [20251231.0, 20251014.0, 20251128.0, 20251114.0, 20250616.0] | Payment date for the accounts receivable transaction stored in YYYYMMDD format. / Payment Date: Indicates the calendar date when payment was received for the receivable entry, formatted as YYYYMMDD.
+  ref_ar integer | samples: [510118.0, 510128.0, 510176.0, 510198.0, 510220.0]
+
+TABLE erp.cd  -- term: Lookup Code (A reference lookup code and its human-readable business description applicable to a specific table and field.)
+  tbl character varying | samples: ["oh", "acct", "itm", "shp"] | The abbreviated name of the table to which the lookup code applies. / Table Name: Identifies the short name of the target table where this reference code is used.
+  fld character varying | samples: ["seg", "cls", "sts", "chnl", "whs"] | The abbreviated name of the field within the table to which the lookup code applies. / Field Name: Specifies the abbreviated attribute name within the target table that uses this reference code.
+  cd character varying | samples: ["HC", "ED", "GV", "IN", "HO"] | The short lookup code value used for the specified table and field. / Code Value: Represents the short reference code value defined for a specific table and attribute.
+  dsc character varying | samples: ["Healthcare", "Education", "Government", "Industrial / manufacturing", "Hospitality"] | The human-readable business description corresponding to the lookup code. / Code Description: Provides the readable business label that explains the meaning of the reference code.
+
+TABLE erp.itm  -- term: Item (A product or inventory item with its specifications, packaging details, pricing, and active status.)
+  itm_no character varying | samples: ["45-13620", "67-79495", "63-33420", "87-16731", "69-38295"] | Unique identifier code assigned to the item. / Item Number: Uniquely identifies an item and serves as the reference linking it to associated order lines.
+  dsc character varying | samples: ["Liner 16gal 6mic", "Liner 33gal 1.2mil Pro", "Liner 55gal 2mil", "Liner 60gal Blk", "Bath Tissue 2-ply"] | Text description detailing the name and specifications of the item. / Description: Provides the product name along with key specifications for the item.
+  cls character | samples: ["PP", "JN", "SF", "CL", "EQ"] | Two-character classification code categorizing the item. / Classification Code: Groups the item into a product category using a two-character code.
+  uom character | samples: ["CS", "BX", "EA"] | Two-character unit of measure code indicating the standard packaging or selling unit for the item. / Unit Of Measure: Defines the item's standard packaging or selling unit of measure using a two-character code.
+  pk_qty integer | samples: [12, 6, 1, 100, 500] | Quantity of individual units contained in a single pack of the item. / Pack Quantity: Counts how many individual pieces are bundled within one pack of the item.
+  lst_prc numeric | samples: [23.26, 23.68, 32.12, 39.76, 41.98] | Standard list price for the item. / List Price: Records the standard list price established for the item.
+  act_fl character | samples: ["Y", "N"] | Single-character flag indicating whether the item is currently active ('Y') or inactive ('N'). / Active Flag: Shows whether the item is active or inactive, formatted as a single character ('Y' for active or 'N' for inactive).
+
+TABLE erp.loc  -- term: Location (A physical geographic place or facility characterized by its type and address components.)
+  loc_id integer | samples: [4003, 4006, 4009, 4012, 4015] | Unique numeric identifier for a location. / Location ID: Uniquely identifies each physical location with an integer key that links other business records to that place.
+  acct_no character varying | samples: ["C860321", "C370437", "C693832", "C631640", "C761113"]
+  ltyp character | samples: ["S", "B"] | Single-character code indicating the type of location. / Location Type Code: Categorizes the facility or place using a single-character code such as S or B.
+  cty character varying | samples: ["Augusta", "Modesto", "Tallahassee", "Durham", "Hickory"] | Name of the city where the location is situated. / City: Captures the city name portion of the physical location's address.
+  st character | samples: ["GA", "NC", "CA", "OH", "TX"] | Two-letter US state abbreviation for the location. / State: Denotes the US state of the location as a two-letter alphabetic abbreviation.
+  zip5 character | samples: ["37832", "94487", "99164", "54498", "89481"] | Five-digit US postal ZIP code for the location. / ZIP Code: Represents the five-digit US postal code assigned to the location's address.
+
+TABLE erp.oh  -- term: Order Header (Header-level information for an order document, including its identifier, date, channel, status, and total amount.)
+  doc integer | samples: [3100001, 3100005, 3100008, 3100010, 3100012] | Numeric identifier for the document or order. / Document ID: Uniquely identifies each order header with a numeric key that links it to its associated order lines and shipments.
+  bt character varying | samples: ["C531295", "C114377", "C288163", "C495510", "C167858"]
+  st_loc integer | samples: [11103, 10321, 12798, 10606, 10657]
+  odt integer | samples: [20241101, 20250425, 20250627, 20240329, 20240705] | Order date stored as an integer in YYYYMMDD format. / Order Date: Captures the calendar date of the order, formatted as an integer in YYYYMMDD format.
+  chnl character | samples: ["W", "E", "P", "R"] | Single-character code representing the channel associated with the order. / Channel Code: Classifies the channel for the order using a single-character code such as W, E, P, or R.
+  sts character | samples: ["I", "X", "S", "H", "O"] | Single-character code indicating the status of the document. / Status Code: Denotes the current state of the order using a single-character code such as I, X, S, H, or O.
+  pro character varying | samples: ["Q4FRT", "BTS25", "Q4F25", "SPR25", "BTS24"] | Alphanumeric code identifying a promotional campaign or seasonal period. / pro: Specifies the promotional campaign or seasonal period attached to the order as an alphanumeric code such as Q4FRT or BTS25.
+  tot_c bigint | samples: [204716, 111286, 75913, 1595, 28545] | Total amount for the document stored as an integer. / Total Amount: Represents the aggregate total value for the order, recorded as a whole integer.
+
+TABLE erp.ol  -- term: Order Line (An individual item entry within an order detailing quantities, pricing, and discounts.)
+  doc integer | samples: [3100168, 3100280, 3100332, 3100349, 3100406]
+  ln smallint | samples: [1, 2, 3, 4, 5] | The sequential line number identifying an individual item within an order. / Line Number: Sequential integer position that uniquely distinguishes each item entry within an order.
+  itm character varying | samples: ["30-70369", "74-47736", "58-87155", "71-87763", "50-51013"]
+  oq integer | samples: [1, 2, 3, 6, 5] | The quantity of units ordered for the line item. / Ordered Quantity: Total count of units requested on this order line.
+  sq integer | samples: [1, 2, 0, 3, 4] | The quantity of units shipped for the line item. / Shipped Quantity: Count of units actually dispatched to fulfill this order line.
+  up numeric | samples: [21.7, 17.66, 18.48, 45.91, 42.75] | The price per single unit for the line item. / Unit Price: Amount charged for each individual unit on this order line.
+  dpct numeric | samples: [0, 2, 5, 3, 12.5] | The percentage discount applied to the line item. / Discount Percentage: Percentage price reduction granted on this order line.
+
+TABLE erp.shp  -- term: Shipment (A record of a shipment of goods transported via a shipping carrier, including its date, weight, and freight cost.)
+  shp_no character varying | samples: ["S7700003", "S7700004", "S7700005", "S7700007", "S7700010"] | Unique identifier assigned to each shipment. / Shipment Number: Uniquely identifies a shipment of goods and connects it to related accounts receivable records.
+  doc integer | samples: [3100061, 3100073, 3100144, 3100147, 3100151]
+  whs character | samples: ["01", "03", "11", "07"] | The character code identifying a warehouse. / whs: Identifies the warehouse linked to the shipment using a character code.
+  sdt integer | samples: [20250724, 20251017, 20241210, 20240826, 20251009] | Shipment date stored as an integer in YYYYMMDD format. / Shipment Date: Records the calendar date the shipment took place, represented as an integer in YYYYMMDD format.
+  carr character varying | samples: ["LTL4", "OWN1", "UPSG", "LTL2", "OWN3"] | Code identifying the shipping carrier used for the shipment. / Shipping Carrier Code: Designates the shipping carrier responsible for transporting the shipment through an alphanumeric code.
+  wt numeric | samples: [19.4, 58.2, 1, 77.6, 116.4] | Weight of the shipment. / Shipment Weight: Measures the numeric weight of the goods transported in the shipment.
+  frt_c integer | samples: [0, 3024, 8169, 6334, 3464] | Freight cost or charge for the shipment stored as an integer. / Freight Cost: Represents the freight charge associated with transporting the shipment, expressed as an integer.
+
+-- Drafted links between tables (none are declared foreign keys)
+erp.acct.prnt_no -> erp.acct.acct_no
+erp.ar.bt -> erp.acct.acct_no
+erp.ar.ref_ar -> erp.ar.ar_no
+erp.ar.shp_no -> erp.shp.shp_no
+erp.loc.acct_no -> erp.acct.acct_no
+erp.oh.bt -> erp.acct.acct_no
+erp.oh.st_loc -> erp.loc.loc_id
+erp.ol.doc -> erp.oh.doc
+erp.ol.itm -> erp.itm.itm_no
+erp.shp.doc -> erp.oh.doc

@@ -1,0 +1,9 @@
+{
+  "db": "erp",
+  "timings": {
+    "migrate_s": 1.0,
+    "ingest_s": 3.9,
+    "semantic_s": 238.3
+  },
+  "semantic_result": "8"
+}

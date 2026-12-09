@@ -1,0 +1,74 @@
+{
+ "setups": {
+  "names": {
+   "answered": 19,
+   "right": 1,
+   "plain_right": 0,
+   "plain_n": 1,
+   "other_right": 1,
+   "other_n": 18,
+   "by_question": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false,
+    "7": false,
+    "8": false,
+    "9": false,
+    "10": false,
+    "11": false,
+    "12": false,
+    "13": false,
+    "14": false,
+    "15": false,
+    "16": true,
+    "17": false,
+    "18": false,
+    "19": false
+   }
+  },
+  "ontology": {
+   "answered": 19,
+   "right": 18,
+   "plain_right": 1,
+   "plain_n": 1,
+   "other_right": 17,
+   "other_n": 18,
+   "by_question": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": false,
+    "12": true,
+    "13": true,
+    "14": true,
+    "15": true,
+    "16": true,
+    "17": true,
+    "18": true,
+    "19": true
+   }
+  }
+ },
+ "cost": {
+  "usd": {
+   "names": 0.4581,
+   "ontology": 0.6243
+  },
+  "tokens": {
+   "names:in": 6378,
+   "names:out": 29265,
+   "ontology:in": 86444,
+   "ontology:out": 24331
+  }
+ }
+}

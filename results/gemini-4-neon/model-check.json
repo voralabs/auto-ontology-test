@@ -1,0 +1,1 @@
+{"id":"google/gemini-4-neon","prompt":"0.000003","completion":"0.000015","ctx":1048576,"params":["include_reasoning","max_tokens","reasoning","reasoning_effort","response_format","seed","stop","structured_outputs","temperature","tool_choice","tools","top_p"]}

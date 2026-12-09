@@ -1,0 +1,1 @@
+proxy on 127.0.0.1:8787 chat=google/gemini-4-neon embed=text-embedding-3-large/2048

@@ -1,0 +1,135 @@
+[
+ {
+  "question_id": 1,
+  "kind": "needs meaning",
+  "challenge": "codes+cents",
+  "question": "What was the net amount billed to Healthcare customers in 2025, in dollars, after credit memos?",
+  "SQL": "select round(sum(case when a.typ='CM' then -a.amt_c else a.amt_c end)/100.0, 2) from erp.ar a join erp.acct c on c.acct_no=a.bt where c.seg='HC' and a.adt between 20250101 and 20251231"
+ },
+ {
+  "question_id": 2,
+  "kind": "needs meaning",
+  "challenge": "codes",
+  "question": "How many orders placed through EDI in 2025 were cancelled?",
+  "SQL": "select count(*) from erp.oh where chnl='E' and sts='X' and odt between 20250101 and 20251231"
+ },
+ {
+  "question_id": 3,
+  "kind": "needs meaning",
+  "challenge": "dates+joins",
+  "question": "For 2025 orders shipped to an address in Texas, what was the average number of days from the order date to the first shipment?",
+  "SQL": "select round(avg(f - o), 2) from (select to_date(h.odt::text,'YYYYMMDD') as o, min(to_date(s.sdt::text,'YYYYMMDD')) as f from erp.oh h join erp.loc l on l.loc_id=h.st_loc join erp.shp s on s.doc=h.doc where l.st='TX' and h.odt between 20250101 and 20251231 group by h.doc, h.odt) x"
+ },
+ {
+  "question_id": 4,
+  "kind": "needs meaning",
+  "challenge": "codes+cents+joins",
+  "question": "How much freight, in dollars, was charged on shipments to Government customers in the fourth quarter of 2025?",
+  "SQL": "select round(sum(s.frt_c)/100.0, 2) from erp.shp s join erp.oh h on h.doc=s.doc join erp.acct c on c.acct_no=h.bt where c.seg='GV' and s.sdt between 20251001 and 20251231"
+ },
+ {
+  "question_id": 5,
+  "kind": "needs meaning",
+  "challenge": "units+codes",
+  "question": "Which product class shipped the most individual units (eaches) on 2025 orders? Give the class name.",
+  "SQL": "select d.dsc from erp.ol l join erp.oh h on h.doc=l.doc join erp.itm i on i.itm_no=l.itm join erp.cd d on d.tbl='itm' and d.fld='cls' and d.cd=i.cls where h.odt between 20250101 and 20251231 group by d.dsc order by sum(l.sq*i.pk_qty) desc limit 1"
+ },
+ {
+  "question_id": 6,
+  "kind": "needs meaning",
+  "challenge": "meaning",
+  "question": "On 2025 orders that have shipped, what share of the ordered quantity was actually shipped? Give a fraction between 0 and 1.",
+  "SQL": "select round(sum(l.sq)::numeric/sum(l.oq), 4) from erp.ol l join erp.oh h on h.doc=l.doc where h.sts in ('S','I') and h.odt between 20250101 and 20251231"
+ },
+ {
+  "question_id": 7,
+  "kind": "needs meaning",
+  "challenge": "hierarchy+cents",
+  "question": "Counting child accounts under their parent account, which account group had the highest net billed amount in 2025? Give the parent account number.",
+  "SQL": "select coalesce(c.prnt_no, c.acct_no) from erp.ar a join erp.acct c on c.acct_no=a.bt where a.adt between 20250101 and 20251231 group by 1 order by sum(case when a.typ='CM' then -a.amt_c else a.amt_c end) desc limit 1"
+ },
+ {
+  "question_id": 8,
+  "kind": "needs meaning",
+  "challenge": "codes+self-join",
+  "question": "How many credit memos were issued in 2025 against invoices billed to Education customers?",
+  "SQL": "select count(*) from erp.ar m join erp.ar i on i.ar_no=m.ref_ar join erp.acct c on c.acct_no=i.bt where m.typ='CM' and m.adt between 20250101 and 20251231 and c.seg='ED'"
+ },
+ {
+  "question_id": 9,
+  "kind": "needs meaning",
+  "challenge": "dates+cents",
+  "question": "As of December 31, 2025, how many dollars of invoices were unpaid and past their due date?",
+  "SQL": "select round(sum(amt_c)/100.0, 2) from erp.ar where typ='IN' and pdt is null and due < 20251231"
+ },
+ {
+  "question_id": 10,
+  "kind": "needs meaning",
+  "challenge": "cents",
+  "question": "What was the average order value in dollars for 2025 orders that used a promotion code, leaving out cancelled orders?",
+  "SQL": "select round(avg(tot_c)/100.0, 2) from erp.oh where pro is not null and sts <> 'X' and odt between 20250101 and 20251231"
+ },
+ {
+  "question_id": 11,
+  "kind": "needs meaning",
+  "challenge": "bill-to vs ship-to",
+  "question": "How many 2025 orders were shipped to an address in a different state from the customer's billing address?",
+  "SQL": "select count(*) from erp.oh h join erp.loc s on s.loc_id=h.st_loc join erp.loc b on b.acct_no=h.bt and b.ltyp='B' where s.st<>b.st and h.odt between 20250101 and 20251231"
+ },
+ {
+  "question_id": 12,
+  "kind": "needs meaning",
+  "challenge": "codes+joins",
+  "question": "How many different customers received at least one 2025 shipment from the Reno warehouse?",
+  "SQL": "select count(distinct h.bt) from erp.shp s join erp.oh h on h.doc=s.doc where s.whs='07' and s.sdt between 20250101 and 20251231"
+ },
+ {
+  "question_id": 13,
+  "kind": "needs meaning",
+  "challenge": "codes+joins",
+  "question": "Which carrier moved the most total weight in 2025 for customers in the Southeast region?",
+  "SQL": "select s.carr from erp.shp s join erp.oh h on h.doc=s.doc join erp.acct c on c.acct_no=h.bt where c.rgn='SE' and s.sdt between 20250101 and 20251231 group by s.carr order by sum(s.wt) desc limit 1"
+ },
+ {
+  "question_id": 14,
+  "kind": "needs meaning",
+  "challenge": "codes",
+  "question": "What was the average line discount percentage on web portal orders in 2025?",
+  "SQL": "select round(avg(l.dpct), 2) from erp.ol l join erp.oh h on h.doc=l.doc where h.chnl='W' and h.odt between 20250101 and 20251231"
+ },
+ {
+  "question_id": 15,
+  "kind": "plain",
+  "challenge": "joins",
+  "question": "How many 2025 orders were split into more than one shipment?",
+  "SQL": "select count(*) from (select h.doc from erp.oh h join erp.shp s on s.doc=h.doc where h.odt between 20250101 and 20251231 group by h.doc having count(*) > 1) x"
+ },
+ {
+  "question_id": 16,
+  "kind": "needs meaning",
+  "challenge": "codes+cents",
+  "question": "What is the total value, in dollars, of orders that are on credit hold?",
+  "SQL": "select round(sum(tot_c)/100.0, 2) from erp.oh where sts='H'"
+ },
+ {
+  "question_id": 17,
+  "kind": "needs meaning",
+  "challenge": "cents+joins",
+  "question": "How many customer accounts were billed more in 2025, net of credit memos, than their credit limit?",
+  "SQL": "select count(*) from (select c.acct_no, max(c.crlim_c) lim, sum(case when a.typ='CM' then -a.amt_c else a.amt_c end) net from erp.ar a join erp.acct c on c.acct_no=a.bt where a.adt between 20250101 and 20251231 group by c.acct_no) x where net > lim"
+ },
+ {
+  "question_id": 18,
+  "kind": "needs meaning",
+  "challenge": "dates+joins",
+  "question": "How many orders did accounts opened in 2025 place in 2025?",
+  "SQL": "select count(*) from erp.oh h join erp.acct c on c.acct_no=h.bt where c.opn_dt between 20250101 and 20251231 and h.odt between 20250101 and 20251231"
+ },
+ {
+  "question_id": 19,
+  "kind": "needs meaning",
+  "challenge": "codes+joins",
+  "question": "Leaving out internal test accounts, how many customer accounts placed at least one order in 2025?",
+  "SQL": "select count(distinct h.bt) from erp.oh h join erp.acct c on c.acct_no=h.bt where c.seg<>'ZZ' and h.odt between 20250101 and 20251231"
+ }
+]

@@ -1,0 +1,56 @@
+== run=gemini-4-neon-low model=google/gemini-4-neon cap=$1.4 dry=false 2026-12-09T06:06:43Z
+{"id":"google/gemini-4-neon","prompt":"0.000003","completion":"0.000015","ctx":1048576,"params":["include_reasoning","max_tokens","reasoning","reasoning_effort","response_format","seed","stop","structured_outputs","temperature","tool_choice","tools","top_p"]}
+{'acct': 1771, 'loc': 4794, 'itm': 900, 'oh': 40529, 'ol': 132056, 'shp': 42578, 'ar': 44418, 'cd': 25}
+NOTICE:  database "erp" does not exist, skipping
+loaded: 40529 orders
+== reusing the ontology built in results/gemini-4-neon
+answer reasoning effort: low
+build spent $0; cap left for the answers $1.4000
+names Q01 21.7s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ... 'Healthcare' OR a.seg = 'He
+ontology Q01 18.2s sql=True finish=stop err=
+names Q02 14.6s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...sts.tbl = 'oh' AND c_sts.fld
+ontology Q02 13.8s sql=True finish=stop err=
+names Q03 12.9s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ..._id JOIN erp.shp ON oh.doc =
+ontology Q03 16.1s sql=True finish=stop err=
+names Q04 19.5s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...E COALESCE(c.dsc, a.seg) = '
+ontology Q04 14.3s sql=True finish=stop err=
+names Q05 13.1s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...' AND c.fld = 'cls' AND c.cd
+ontology Q05 13.0s sql=True finish=stop err=
+names Q06 13.4s sql=True finish=stop err=InvalidTextRepresentation('invalid input syntax for type integer: "2025-01-01"\nLINE 1: ...oh JOIN e
+ontology Q06 15.9s sql=True finish=stop err=
+names Q07 16.0s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...JOIN erp.acct a ON a.acct_no
+ontology Q07 14.8s sql=True finish=stop err=
+names Q08 18.6s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...= a.seg AND seg_cd.dsc = 'Ed
+ontology Q08 10.4s sql=True finish=stop err=
+names Q09 16.8s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer <= date\nLINE 1: ...typ WHERE LOWER(c.dsc) LIKE 
+ontology Q09 11.1s sql=True finish=stop err=
+names Q10 19.1s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...ND cd.fld = 'sts' AND cd.cd 
+ontology Q10 13.1s sql=True finish=stop err=
+names Q11 27.0s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...p) IN ('B', 'BT', 'BILL', 'B
+ontology Q11 20.7s sql=True finish=stop err=
+names Q12 15.8s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...S c ON c.fld = 'whs' AND c.c
+ontology Q12 12.3s sql=True finish=stop err=
+names Q13 14.3s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...t' AND r.fld = 'rgn' AND r.c
+ontology Q13 11.2s sql=True finish=stop err=
+names Q14 18.5s sql=True finish=stop err=InvalidTextRepresentation('invalid input syntax for type integer: "2025-01-01"\nLINE 1: ...nl\' WHER
+ontology Q14 10.2s sql=True finish=stop err=
+names Q15 8.2s sql=True finish=stop err=InvalidTextRepresentation('invalid input syntax for type integer: "2025-01-01"\nLINE 1: ... o JOIN e
+ontology Q15 8.0s sql=True finish=stop err=
+names Q16 11.2s sql=True finish=stop err=
+ontology Q16 13.3s sql=True finish=stop err=
+names Q17 18.2s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...t a JOIN erp.ar r ON r.bt = 
+ontology Q17 19.6s sql=True finish=stop err=
+names Q18 10.2s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...OIN erp.acct a ON o.bt = a.a
+ontology Q18 7.0s sql=True finish=stop err=
+names Q19 16.6s sql=True finish=stop err=UndefinedFunction("operator does not exist: integer >= date\nLINE 1: ...o JOIN erp.acct a ON a.acct_
+ontology Q19 17.3s sql=True finish=stop err=
+spent on the answers: $1.0824
+# ERP test: results
+
+| Setup | Right | Questions that only need joins | Questions that need codes, units or meaning | Cost of the answers |
+|---|---|---|---|---|
+| Table and column names only | 1 of 19 | 0 of 1 | 1 of 18 | $0.46 |
+| Names plus everything Auto Ontology generated | 18 of 19 | 1 of 1 | 17 of 18 | $0.62 |
+
+Building the ontology cost $0.00. Total $1.08.
+== done 2026-12-09T06:16:35Z

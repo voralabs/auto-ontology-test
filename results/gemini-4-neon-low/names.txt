@@ -1,0 +1,9 @@
+-- Tables in this database and their columns
+erp.acct: acct_no, acct_nm, prnt_no, rgn, seg, crlim_c, opn_dt, sts
+erp.ar: ar_no, typ, shp_no, bt, adt, amt_c, due, pdt, ref_ar
+erp.cd: tbl, fld, cd, dsc
+erp.itm: itm_no, dsc, cls, uom, pk_qty, lst_prc, act_fl
+erp.loc: loc_id, acct_no, ltyp, cty, st, zip5
+erp.oh: doc, bt, st_loc, odt, chnl, sts, pro, tot_c
+erp.ol: doc, ln, itm, oq, sq, up, dpct
+erp.shp: shp_no, doc, whs, sdt, carr, wt, frt_c
